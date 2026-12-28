@@ -1,0 +1,310 @@
+<!doctype html>
+<html lang="zh-CN" data-app-version="5.1.1">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0857bf">
+  <title>星途军团 V5.1.1 · 触控优化版</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Crect width='48' height='48' rx='14' fill='%231466e0'/%3E%3Cpath d='M24 2Q27 21 46 24Q27 27 24 46Q21 27 2 24Q21 21 24 2' fill='%23ffda31' stroke='white' stroke-width='2'/%3E%3C/svg%3E">
+  <!-- local-start -->
+  <script>if (location.protocol === 'file:') location.replace('./星途军团-V5.1.1.html');</script>
+  <!-- local-end -->
+  <link rel="stylesheet" href="./css/style.css?v=5.1.1">
+</head>
+<body data-state="ready">
+  <svg aria-hidden="true" class="symbols" xmlns="http://www.w3.org/2000/svg" width="0" height="0">
+    <defs>
+      <symbol viewBox="0 0 32 32" id="i-flag"><path d="M5 28V5m1 1c7-7 11 5 21-1v14c-9 6-13-5-21 1Z" stroke="currentColor" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-width="3.6"/><path fill="currentColor" d="m16 7 1.6 3.2 3.5.6-2.6 2.4.7 3.5-3.2-1.6-3.2 1.6.7-3.5-2.6-2.4 3.5-.6Z"/></symbol>
+      <symbol viewBox="0 0 32 32" id="i-math"><path d="M2 18h5l5 10L18 5h12M21 15l8 10m0-10-8 10" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round"/></symbol>
+      <symbol viewBox="0 0 32 32" id="i-loop"><path d="M16 16C12 11 11 9 8 9c-8 0-8 14 0 14 6 0 10-14 16-14 8 0 8 14 0 14-3 0-5-3-6-4" stroke="currentColor" stroke-linecap="round" stroke-width="3.9" fill="none"/></symbol>
+      <symbol viewBox="0 0 32 32" id="i-play"><path d="M7 6Q7 1 12 4L29 14Q32 16 29 18L12 28Q7 31 7 26Z" fill="currentColor"/></symbol>
+      <symbol viewBox="0 0 32 32" id="i-pause"><rect x="5" y="4" width="8" height="24" rx="3" fill="currentColor"/><rect x="19" y="4" width="8" height="24" rx="3" fill="currentColor"/></symbol>
+      <symbol viewBox="0 0 32 32" id="i-retry"><path d="M7 10a11 11 0 1 1-1 10" stroke="currentColor" stroke-width="4.3" fill="none" stroke-linecap="round"/><path d="M3 3 2 14l12-1Z" fill="currentColor"/></symbol>
+      <symbol viewBox="0 0 32 32" id="i-sound"><path d="M3 11h5l7-6q2-1 2 1v20q0 2-2 1l-7-6H3q-1 0-1-1v-8q0-1 1-1" fill="currentColor"/><path d="M21 11q4 5 0 10m4-14q8 9 0 18" stroke="currentColor" stroke-linecap="round" stroke-width="3" fill="none"/></symbol>
+      <symbol viewBox="0 0 32 32" id="i-quiet"><path d="M3 11h5l7-6q2-1 2 1v20q0 2-2 1l-7-6H3q-1 0-1-1v-8q0-1 1-1" fill="currentColor"/><path d="m21 12 8 8m0-8-8 8" stroke="currentColor" stroke-linecap="round" stroke-width="3" fill="none"/></symbol>
+      <symbol viewBox="0 0 32 32" id="i-chevron"><path d="m12 7 9 9-9 9" stroke="currentColor" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" fill="none"/></symbol>
+      <symbol viewBox="0 0 32 32" id="i-close"><path d="m7 7 18 18m0-18L7 25" stroke="currentColor" stroke-linecap="round" stroke-width="5" fill="none"/></symbol>
+      <symbol viewBox="0 0 32 32" id="i-edit"><path d="m6 20 15-15q2-2 4 0l2 2q2 2 0 4L12 26l-8 2Z" fill="currentColor"/></symbol>
+    </defs>
+  </svg>
+  <main id="app">
+    <!-- 远景在独立图层，只在跨区时改变透明度。 -->
+    <div id="vista" aria-hidden="true">
+      <picture><source media="(max-aspect-ratio: 4/5)" srcset="./assets/canyon-p.webp?v=5.1.1"><img id="sky-canyon" src="./assets/canyon.webp?v=5.1.1" alt=""></picture>
+      <picture><source media="(max-aspect-ratio: 4/5)" srcset="./assets/city-p.webp?v=5.1.1"><img id="sky-city" src="./assets/city.webp?v=5.1.1" alt=""></picture>
+      <picture><source media="(max-aspect-ratio: 4/5)" srcset="./assets/glacial-p.webp?v=5.1.1"><img id="sky-glacial" src="./assets/glacial.webp?v=5.1.1" alt=""></picture>
+    </div>
+    <div id="stage-shell">
+      <canvas id="game-canvas" aria-label="双车道增兵跑酷，点按左右半屏或横向拖动换道"></canvas>
+    </div>
+    <header id="hud-top" class="hidden">
+      <div class="hud-row">
+        <div class="army-pill plate" title="真实兵力">
+          <i class="token pilot"></i><span><small>兵力</small><b id="hud-army">5</b></span>
+        </div>
+        <div class="hp-box plate">
+          <i class="token heart" aria-hidden="true"></i>
+          <div><div class="hp-header"><small>生命</small><b id="hud-hp-text">100/100</b></div>
+          <div class="bar-track"><div id="hud-hp-fill" class="bar-fill hp-fill"></div></div></div>
+        </div>
+        <div class="hud-actions">
+          <button id="btn-mute" class="icon-btn" title="静音开关 (M)" aria-label="静音" aria-pressed="false"><svg><use href="#i-sound"/></svg></button>
+          <button id="btn-restart-top" class="icon-btn" title="重新开始 (R)" aria-label="重新开始"><svg><use href="#i-retry"/></svg></button>
+          <button id="btn-pause" class="icon-btn" title="暂停 / 继续 (空格、P 或 Esc)" aria-label="暂停"><svg><use href="#i-pause"/></svg></button>
+        </div>
+      </div>
+      <div class="progress-row plate">
+        <span id="hud-mode-tag">普通</span>
+        <b id="hud-biome-tag">晨曦翡翠峡谷</b>
+        <div class="bar-track journey"><div id="hud-progress-fill" class="bar-fill"></div></div>
+        <svg><use href="#i-flag"/></svg>
+        <b id="hud-distance">0 m</b>
+      </div>
+      <div id="hud-boss" class="boss-bar hidden">
+        <div><strong id="hud-boss-name"></strong><span id="hud-boss-phase"></span><b id="hud-boss-hp-text"></b></div>
+        <div class="bar-track boss-track"><div id="hud-boss-fill" class="bar-fill"></div></div>
+      </div>
+      <section id="math-hud" hidden aria-label="数学进阶">
+        <div class="math-caption">
+          <b id="math-index"></b><span id="math-seconds" hidden></span><span id="math-chain"></span><strong id="math-prize"></strong>
+        </div>
+        <div class="math-line" aria-live="polite" aria-atomic="true">
+          <button id="answer-left" class="answer"><small>左</small><b></b></button>
+          <span id="math-expression"></span>
+          <button id="answer-right" class="answer"><b></b><small>右</small></button>
+        </div>
+        <div class="math-track" aria-hidden="true"><i id="math-remaining"></i></div>
+      </section>
+      <div id="hud-buffs"></div>
+    </header>
+    <div id="touch-hint" class="touch-hint hidden" role="group" aria-label="车道转向控制">
+      <button id="btn-lane-left" class="lane-btn" title="向左切道 (← / A / 滚轮下滚)" aria-label="向左切道"><svg><use href="#i-chevron"/></svg>左</button>
+      <span class="lane-hint"><span id="resume-lane" aria-live="polite" hidden>可预选车道</span><span class="keyboard-hint">← →　A / D　滚轮 ↑右 ↓左</span><span class="touch-label">左右拖动或点按换道</span></span>
+      <button id="btn-lane-right" class="lane-btn" title="向右切道 (→ / D / 滚轮上滚)" aria-label="向右切道">右<svg><use href="#i-chevron"/></svg></button>
+    </div>
+
+    <section id="overlay-start" aria-label="主菜单">
+      <img class="home-sky" src="./assets/orbit.webp?v=5.1.1" fetchpriority="high" alt="">
+      <div id="stardust" aria-hidden="true"><i class="comet"></i><i class="comet"></i></div>
+      <div class="squad-art"><img src="./assets/team.webp?v=5.1.1" fetchpriority="high" alt="星耳队长和星火小队飞向天空"></div>
+      <nav class="home-tools" aria-label="菜单工具">
+        <button id="best-record-box" class="home-record" aria-label="最高纪录"><i class="token trophy"></i><span>最高纪录<strong id="best-record-text">暂无纪录</strong></span><svg><use href="#i-chevron"/></svg></button>
+        <button id="btn-how" class="tool-btn"><i class="token book"></i>玩法说明</button>
+        <button id="btn-settings" class="tool-btn"><i class="token gear"></i>设置</button>
+      </nav>
+      <div class="home-content">
+        <h1><img class="wordmark" src="./assets/wordmark.webp?v=5.1.1" fetchpriority="high" alt="星途军团"></h1>
+        <div class="launch">
+          <div class="mode-selector" role="group" aria-label="游戏模式">
+            <button id="mode-normal" class="mode-btn active" aria-pressed="true" data-mode="normal"><svg><use href="#i-flag"/></svg>普通闯关</button>
+            <button id="mode-math" class="mode-btn" aria-haspopup="dialog" aria-controls="grade-dialog" aria-pressed="false" data-mode="math"><svg><use href="#i-math"/></svg><span>数学进阶<small id="mode-grade" hidden></small></span></button>
+            <button id="mode-endless" class="mode-btn" aria-pressed="false" data-mode="endless"><svg><use href="#i-loop"/></svg>无尽征程</button>
+          </div>
+          <div class="launch-actions">
+            <button id="btn-start" disabled class="primary-btn"><svg><use href="#i-play"/></svg><span>准备中…</span><small id="start-math-tip" hidden>算出答案，换道进门</small></button>
+            <button id="btn-grade-switch" aria-haspopup="dialog" aria-controls="grade-dialog" hidden>
+              <svg aria-hidden="true"><use href="#i-retry"/></svg>切换学段
+            </button>
+          </div>
+          <div class="seed-box">
+            <label for="input-seed">关卡种子</label>
+            <input id="input-seed" type="text" maxlength="24" placeholder="留空随机" autocomplete="off" autocorrect="off" spellcheck="false" autocapitalize="characters" aria-label="关卡种子，同一种子生成相同路线">
+            <label for="input-seed" aria-hidden="true"><svg><use href="#i-edit"/></svg></label>
+            <button id="btn-random-seed" title="随机种子" aria-label="随机种子"><i class="token die"></i></button>
+          </div>
+        </div>
+      </div>
+      <small class="version">V5.1.1 · 触控优化版</small>
+      <p id="load-error" role="alert" hidden>资源加载失败，请重新解压全部文件，或直接打开“星途军团-V5.1.1.html”。</p>
+      <noscript>请在浏览器中启用 JavaScript 后打开游戏。</noscript>
+    </section>
+
+    <section id="resume-count" hidden role="status" aria-live="assertive" aria-atomic="true" aria-label="恢复倒计时">
+      <div class="resume-badge">
+        <strong id="resume-number"></strong>
+        <span>准备出发</span>
+      </div>
+    </section>
+    <section id="overlay-pause" class="overlay-modal hidden" role="dialog" aria-modal="true" aria-labelledby="pause-title">
+      <div class="modal-card pause-card">
+        <div class="portrait salute"></div>
+        <h2 id="pause-title" class="ribbon">战斗暂停</h2>
+        <p id="pause-math" hidden></p>
+        <p class="pause-meta">关卡种子 <b id="pause-seed"></b><br>当前兵力 <b id="pause-army"></b></p>
+        <div class="btn-stack">
+          <button id="btn-resume" class="primary-btn"><svg><use href="#i-play"/></svg>继续战斗<small class="resume-hint">3 秒准备</small></button>
+          <button id="btn-restart-pause" class="secondary-btn"><svg><use href="#i-retry"/></svg>本局重开</button>
+          <button id="btn-back-menu" class="ghost-btn">返回主菜单</button>
+        </div>
+      </div>
+    </section>
+    <section id="overlay-result" class="overlay-modal hidden" role="dialog" aria-modal="true" aria-labelledby="result-badge">
+      <div class="modal-card result-card">
+        <div id="result-art" class="portrait"></div>
+        <h2 id="result-badge" class="ribbon">胜利通关</h2>
+        <p id="result-title"></p>
+        <div class="score-row"><i class="token wings"></i>综合得分 <b id="res-score">0</b><em id="new-best" hidden>新纪录</em></div>
+        <dl class="stats-grid">
+          <div><dt>最终 / 峰值兵力</dt><dd id="res-army"></dd></div>
+          <div><dt>击败怪物</dt><dd id="res-kills"></dd></div>
+          <div><dt>推进距离</dt><dd id="res-dist"></dd></div>
+          <div><dt>战斗耗时</dt><dd id="res-time"></dd></div>
+          <div><dt>最佳单门增益</dt><dd id="res-best-gate"></dd></div>
+          <div><dt>击破补给箱</dt><dd id="res-crates"></dd></div>
+        </dl>
+        <section id="math-result" hidden aria-label="答题战绩">
+          <div class="math-summary"><b id="math-stars"></b><b id="math-total"></b><b id="math-best"></b></div>
+          <details id="math-review">
+            <summary id="review-title">错题回顾</summary>
+            <ol id="review-list"></ol>
+          </details>
+        </section>
+        <p class="result-seed-line">关卡种子 <b id="res-seed"></b></p>
+        <p id="result-subtitle"></p>
+        <div class="btn-stack">
+          <button id="btn-replay-same" class="primary-btn"><svg><use href="#i-retry"/></svg>再来一局</button>
+          <div class="btn-pair">
+            <button id="btn-result-menu" class="ghost-btn">返回主菜单</button>
+            <button id="btn-replay-new" class="secondary-btn"><i class="token die"></i>随机新局</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <dialog id="grade-dialog" aria-labelledby="grade-title" aria-describedby="grade-intro">
+    <div class="grade-deck">
+      <div class="grade-banner">
+        <i class="token pilot" aria-hidden="true"></i>
+        <div><h2 id="grade-title">选择学段</h2>
+        <p id="grade-intro">每局 20 题，选好后回到首页出发</p></div>
+      </div>
+      <button id="grade-cancel" class="icon-btn" aria-label="取消选择"><svg><use href="#i-close"/></svg></button>
+      <div class="grade-grid">
+        <button id="grade-primary" data-grade="primary">
+          <i class="planet" aria-hidden="true"><span>＋</span></i>
+          <strong>小学</strong><small>四则 · 分数 · 百分数</small><em class="grade-score"></em>
+        </button>
+        <button id="grade-junior" data-grade="junior">
+          <i class="planet" aria-hidden="true"><span>√</span></i>
+          <strong>初中</strong><small>有理数 · 方程 · 根式</small><em class="grade-score"></em>
+        </button>
+        <button id="grade-senior" data-grade="senior">
+          <i class="planet" aria-hidden="true"><span>x²</span></i>
+          <strong>高中</strong><small>函数 · 三角 · 数列</small><em class="grade-score"></em>
+        </button>
+        <button id="grade-college" data-grade="college">
+          <i class="planet" aria-hidden="true"><span>∫</span></i>
+          <strong>大学</strong><small>矩阵 · 概率 · 微积分</small><em class="grade-score"></em>
+        </button>
+        <button id="grade-classic" data-grade="classic">
+          <i class="token wings" aria-hidden="true"></i>
+          <strong>综合进阶</strong><small>原 V5 题库</small><em class="grade-score"></em>
+        </button>
+      </div>
+      <p class="grade-tip">点左右数字换道，穿门时锁定答案。<br>想多读一会儿？在设置里选“从容”。</p>
+    </div>
+  </dialog>
+  <dialog id="menu-dialog" aria-labelledby="dialog-title">
+    <div class="modal-card">
+      <button id="btn-close" class="icon-btn" aria-label="关闭"><svg><use href="#i-close"/></svg></button>
+      <h2 class="ribbon"><i id="dialog-icon" class="token"></i><span id="dialog-title"></span></h2>
+      <section id="panel-record" hidden>
+        <dl class="records">
+          <div><dt>最高综合得分</dt><dd id="record-score">—</dd></div>
+          <div><dt>历史峰值兵力</dt><dd id="record-army">—</dd></div>
+          <div><dt>普通模式通关</dt><dd id="record-wins">—</dd></div>
+          <div><dt>无尽最远距离</dt><dd id="record-endless">—</dd></div>
+        </dl>
+        <div id="math-record"><h3>数学进阶 · 各自最佳</h3>
+          <dl class="grade-records">
+            <div><dt>小学</dt><dd id="record-primary"></dd></div>
+            <div><dt>初中</dt><dd id="record-junior"></dd></div>
+            <div><dt>高中</dt><dd id="record-senior"></dd></div>
+            <div><dt>大学</dt><dd id="record-college"></dd></div>
+            <div><dt>综合</dt><dd id="record-math"></dd></div>
+          </dl>
+        </div>
+        <p class="note" id="record-note">每局结束后，纪录自动保存在当前浏览器。</p>
+      </section>
+      <section id="panel-settings" hidden>
+        <button id="settings-grade" aria-haspopup="dialog" aria-controls="grade-dialog">
+          <span>数学进阶<strong id="settings-grade-label">未选学段</strong></span>
+          <b>切换学段<svg aria-hidden="true"><use href="#i-chevron"/></svg></b>
+        </button>
+        <label class="option">全部声音<input id="toggle-sound" type="checkbox" role="switch" checked></label>
+        <label class="option">背景音乐<input id="toggle-music" type="checkbox" role="switch" checked></label>
+        <label class="option music-volume">音乐音量<span><input id="music-volume" type="range" min="0" max="100" step="1" value="42" aria-label="音乐音量"><output id="music-volume-label">42%</output></span></label>
+        <label class="option">画面震动<input id="toggle-shake" type="checkbox" role="switch" checked></label>
+        <label class="option">精简动效<input id="toggle-motion" type="checkbox" role="switch"></label>
+        <label class="option">画面精度<select id="quality"><option value="auto">自动</option><option value="high">高清</option><option value="lite">流畅</option></select></label>
+        <label class="option">进阶读题节奏<select id="math-pace"><option value="standard">标准</option><option value="relaxed">从容</option></select></label>
+        <p class="note">新学段会给后面的题目更多时间。“从容”让读题路段再放慢至 70%，巨像战恢复原速。战斗耗时按游戏内时钟统计。自动模式会根据运行速度调整清晰度。精简动效会减少背景动画和粒子，保留换道提示和危险预警。</p>
+      </section>
+      <section id="panel-help" hidden>
+        <div class="help-tabs" role="group" aria-label="玩法说明分类">
+          <button data-page="0" aria-pressed="true">操作</button>
+          <button data-page="1" aria-pressed="false">光幕</button>
+          <button data-page="2" aria-pressed="false">图鉴</button>
+          <button data-page="3" aria-pressed="false">数学进阶</button>
+        </div>
+        <div class="help-page mini-tips">
+          <h3>带领小队跑到终点</h3>
+          <p>队长自动前进、发射星能。左右换道，穿过光幕增加兵力，躲开路障和巨像的红色预警。小队归零还能再招募，队长生命耗尽才会失败。</p>
+          <dl class="controls">
+            <div><dt>手机</dt><dd>横向拖动、点按半屏或左右按钮</dd></div>
+            <div><dt>键盘</dt><dd>方向键 ← →、A / D 或小键盘 4 / 6</dd></div>
+            <div><dt>鼠标</dt><dd>滚轮上滚右移、下滚左移，也能点按和拖动</dd></div>
+            <div><dt>快捷键</dt><dd>空格 / P / Esc 暂停或继续，R 重开，M 静音</dd></div>
+          </dl>
+          <p class="note">继续时倒数 3 秒。用左右按钮或方向键预选车道，倒数结束后生效。再按暂停可取消倒数。切到后台会暂停。普通闯关约 2～3 分钟。无尽征程会反复遇到巨像，难度逐步上升。同模式、同学段、同种子可以重现路线。打开页面或返回主菜单会换新种子，也可以手动填写或点骰子。结算的“再来一局”保留原种子。</p>
+        </div>
+        <div class="help-page" hidden>
+          <h3>每对光幕只能选一扇</h3>
+          <p>按队长通过时所在的车道结算。开局先用加法积累兵力，人数多时抓住乘法机会。</p>
+          <dl class="gate-demo">
+            <div><dt>+8</dt><dd>绿色增加兵力，直接加到现有小队里。</dd></div>
+            <div><dt>×2</dt><dd>蓝色扩大队伍。组合光幕按标出的先后顺序计算。</dd></div>
+            <div><dt>−5</dt><dd>红色减少兵力。带闪电的光幕可以射击充能，在通过前提高数值。</dd></div>
+            <div><dt>护盾</dt><dd>紫色提供限时强化。补给箱也有奖励，记得先击破。</dd></div>
+          </dl>
+          <p class="note">兵力以左上角数字为准。人多时，橙色队员代表扩大的编队。</p>
+        </div>
+        <div class="help-page" hidden>
+          <div class="bestiary">
+            <div><i></i><b>星尘史莱姆</b>成群靠近</div>
+            <div><i></i><b>疾风尖刺怪</b>高速冲刺</div>
+            <div><i></i><b>晶甲盾卫</b>先破盾</div>
+            <div><i></i><b>虚空唤灵师</b>召唤小怪</div>
+            <div><i></i><b>重装精英</b>击败获增援</div>
+            <div><i></i><b>星核巨像</b>半血后过载</div>
+          </div>
+          <p class="note">补给箱上的符号分别代表招募、连射、溅射、护盾和回复生命。小心红色路障，碰到会受损。</p>
+        </div>
+        <div class="help-page math-help" hidden>
+          <h3>算出答案，换道进门</h3>
+          <p>点“数学进阶”选学段，再按挑战出发。首页和设置里都能切换学段。点题板数字或左右换道，亮边跟随队长，穿门时才确定答案。□ 表示填空，只有 x 的方程要求出 x。学段内每 5 题进一阶，倒计时显示预计剩余读题秒数。综合进阶沿用 V5 题目与节奏。</p>
+          <dl class="gate-demo">
+            <div><dt>24 的 3/4</dt><dd>先用 24 除以 4，再乘 3，选 18。填 □% 时只选百分号前的数。</dd></div>
+            <div><dt>2 × √64</dt><dd>8 × 8 = 64，所以选 16。负数前的减号也要看清。</dd></div>
+            <div><dt>3x + 2 = 17</dt><dd>求 x，先减 2 再除以 3，选 5。</dd></div>
+            <div><dt>log₂(16)</dt><dd>问 2 的几次方是 16。2⁴ = 16，选 4。</dd></div>
+          </dl>
+          <p>大学题用双层方括号逐行写矩阵，ᵀ 表示转置，i² = −1，f′ 表示导函数。定积分符号右下和右上分别是下限和上限。</p>
+          <p class="note">全程 20 题。每连对 3 题，当次增兵和答题分翻倍。答错只中断连对，不扣兵或生命。答对 12、16、20 题可得一、二、三星。击败巨像即可通关。</p>
+        </div>
+      </section>
+    </div>
+  </dialog>
+  <div id="art-bank" hidden aria-hidden="true">
+    <img id="art-runners" src="./assets/runners.webp?v=5.1.1" alt="">
+    <img id="art-invaders" src="./assets/invaders.webp?v=5.1.1" alt="">
+    <img id="art-decks" src="./assets/decks.webp?v=5.1.1" alt="">
+    <img id="art-props" src="./assets/props.webp?v=5.1.1" alt="">
+    <img id="art-islands" src="./assets/islands.webp?v=5.1.1" alt="">
+    <img id="art-cargo" src="./assets/cargo.webp?v=5.1.1" alt="">
+    <img id="art-tokens" src="./assets/tokens.webp?v=5.1.1" alt="">
+    <img id="art-reactions" src="./assets/reactions.webp?v=5.1.1" alt="">
+  </div>
+  <script type="module" src="./src/main.js?v=5.1.1"></script>
+</body>
+</html>

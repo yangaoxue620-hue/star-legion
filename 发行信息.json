@@ -1,0 +1,30 @@
+{
+  "version": "5.1.1",
+  "edition": "触控优化版",
+  "packTime": "2026-12-28T10:25:32+08:00",
+  "htmlSha256": "dab51972fd44017c29e00a36b1c6850f30a0992bffa45f3e49c5b13ecbdf003b",
+  "htmlMD5": "dc8048a7e940d1a8c825a12a2f706edd",
+  "htmlBytes": 8140535,
+  "parentSHA256": "c87a17cc1f2a82f35445f3507b85994473fd99a180157dab5a8d25a412d7354d",
+  "environment": {
+    "platform": "Windows",
+    "browser": "Chrome/159.0.8154.113",
+    "node": "24.16.0",
+    "python": "3.14.4"
+  },
+  "deployed": true,
+  "qa": {
+    "unitTests": 50,
+    "generatedQuestions": 2000000,
+    "viewports": 19,
+    "questionBoards": 1900,
+    "realTimePrimarySeconds": 217.89,
+    "realTimePrimaryCorrect": 20,
+    "physicalPhoneV510Feedback": true,
+    "physicalPhoneV511Retest": true,
+    "physicalPhoneV511ConfirmedAt": "2026-12-28T10:24:52+08:00",
+    "physicalPhoneV511Result": "用户明确确认线上手机测试通过；设备、浏览器及逐项结果未提供。"
+  },
+  "deployedAt": "2026-12-28T10:01:58+08:00",
+  "onlineUrl": "https://game.lexvoc.com/"
+}

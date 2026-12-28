@@ -1,0 +1,27 @@
+{
+  "name": "star-legion-runner",
+  "version": "5.1.1",
+  "description": "星途军团 V5.1.1 · 触控优化版",
+  "type": "module",
+  "private": true,
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "scripts": {
+    "build": "node tools/build.mjs",
+    "stage": "node tools/stage.mjs",
+    "serve": "node tools/serve.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "test:questions": "node tests/question-audit.mjs 20000",
+    "test:browser": "node tests/education-browser.mjs",
+    "test:touch": "node tests/swipe-tap.mjs",
+    "test:layout": "node tests/viewport.mjs",
+    "test:live": "node tests/real-time.mjs",
+    "test:cache": "node tests/cache-upgrade.mjs",
+    "test:resilience": "node tests/resilience.mjs",
+    "test:fix": "node --test tests/resume.test.mjs && node tests/mobile-smoke.mjs",
+    "test:mobile-layout": "node tests/mobile-layout.mjs",
+    "test:cache510": "node tests/cache-upgrade.mjs --v510",
+    "regression": "node --test tests/*.test.mjs && node tests/question-audit.mjs 20000 && node tests/mobile-smoke.mjs && node tests/mobile-layout.mjs && node tests/education-browser.mjs && node tests/viewport.mjs && node tests/swipe-tap.mjs && node tests/resilience.mjs && node tests/cache-upgrade.mjs && node tests/cache-upgrade.mjs --v510 && node tests/real-time.mjs"
+  }
+}
