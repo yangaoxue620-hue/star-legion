@@ -1,0 +1,62 @@
+[
+  {
+    "step": "tools/build.mjs",
+    "exit": 0,
+    "log": "step-01.txt"
+  },
+  {
+    "step": "tools/stage.mjs",
+    "exit": 0,
+    "log": "step-02.txt"
+  },
+  {
+    "step": "--test --test-reporter=spec tests/*.test.mjs",
+    "exit": 0,
+    "log": "step-03.txt"
+  },
+  {
+    "step": "tests/question-audit.mjs 20000",
+    "exit": 0,
+    "log": "step-04.txt"
+  },
+  {
+    "step": "tests/mobile-smoke.mjs",
+    "exit": 0,
+    "log": "step-05.txt"
+  },
+  {
+    "step": "tests/mobile-layout.mjs",
+    "exit": 0,
+    "log": "step-06.txt"
+  },
+  {
+    "step": "tests/education-browser.mjs",
+    "exit": 0,
+    "log": "step-07.txt"
+  },
+  {
+    "step": "tests/viewport.mjs",
+    "exit": 0,
+    "log": "step-08.txt"
+  },
+  {
+    "step": "tests/swipe-tap.mjs",
+    "exit": 0,
+    "log": "step-09.txt"
+  },
+  {
+    "step": "tests/resilience.mjs",
+    "exit": 0,
+    "log": "step-10.txt"
+  },
+  {
+    "step": "tests/cache-upgrade.mjs",
+    "exit": 0,
+    "log": "step-11.txt"
+  },
+  {
+    "step": "tests/cache-upgrade.mjs --v510",
+    "exit": 0,
+    "log": "step-12.txt"
+  }
+]

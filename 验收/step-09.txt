@@ -1,0 +1,1 @@
+PASS 8 single taps and 9 drag-out / cancel checks after swipes

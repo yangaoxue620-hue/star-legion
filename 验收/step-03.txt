@@ -1,0 +1,70 @@
+✔ V5.0.2 original 17 PNG, 17 WebP, 3 MP3, art prompts and musical source remain byte identical (69.0099ms)
+✔ Explicit identical seeds and steering in V5.0.2 and V5.1.1 match through victory, defeat and second endless boss (6319.4906ms)
+ℹ [{"mode":"normal","seed":"STAR-2026","policy":"active","ticks":8414,"state":"victory","score":4776,"bosses":1},{"mode":"normal","seed":"EDU-2026","policy":"active","ticks":8377,"state":"victory","score":4598,"bosses":1},{"mode":"normal","seed":"  星火-5  ","policy":"idle","ticks":15532,"state":"defeat","score":4226,"bosses":0},{"mode":"normal","seed":"STAR-2026","policy":"idle","ticks":12473,"state":"defeat","score":3348,"bosses":0},{"mode":"endless","seed":"STAR-2026","policy":"active","ticks":8758,"state":"playing","score":5754,"bosses":2},{"mode":"endless","seed":"EDU-2026","policy":"active","ticks":8250,"state":"playing","score":5891,"bosses":2},{"mode":"endless","seed":"  星火-5  ","policy":"idle","ticks":8543,"state":"defeat","score":2045,"bosses":0},{"mode":"endless","seed":"STAR-2026","policy":"idle","ticks":6228,"state":"defeat","score":1421,"bosses":0},{"mode":"math","seed":"STAR-2026","policy":"active","ticks":9290,"state":"victory","score":4378,"bosses":1},{"mode":"math","seed":"EDU-2026","policy":"active","ticks":9391,"state":"victory","score":4544,"bosses":1},{"mode":"math","seed":"  星火-5  ","policy":"idle","ticks":15940,"state":"defeat","score":4226,"bosses":0},{"mode":"math","seed":"STAR-2026","policy":"idle","ticks":12978,"state":"defeat","score":3233,"bosses":0}]
+✔ V4 matches V3.2 in nine rule modules. V5 keeps the eight standalone modules and shared simulation methods (10.5899ms)
+✔ Every local JS module, CSS, raster and responsive image URL is release-versioned (15.9455ms)
+✔ Scene transitions stay continuous in normal and endless runs (0.5335ms)
+✔ Known route, end-of-step summary and score including the giant (932.7034ms)
+✔ Double-click page has no external scripts, style sheets or image URLs (82.468ms)
+✔ All finite parameter tuples in 80 grade templates agree with a second solution derived from the printed numbers (156.9272ms)
+ℹ {"primary":{"templates":20,"tuples":1858,"min":1,"max":98,"longestLine":12,"domains":[["sum",91],["difference",153],["product",64],["quotient",64],["missing",70],["order",240],["split",140],["group",120],["share",240],["twoSteps",252],["mean",44],["unitFraction",64],["fraction",40],["whole",40],["rest",56],["percent",35],["percentGap",63],["price",40],["increase",24],["leftOver",18]],"printed":1858},"junior":{"templates":20,"tuples":2069,"min":-81,"max":77,"longestLine":18,"domains":[["signed",121],["negSub",64],["absolute",121],["negMul",64],["negPow",56],["translate",72],["negativeX",42],["proportion",120],["oneStep",210],["parenX",210],["sqrt",10],["doubleRoot",56],["squares",16],["factor",49],["factorDiff",8],["line",280],["inverse",147],["bothSides",200],["solvePair",48],["radicalX",175]],"printed":2027},"senior":{"templates":20,"tuples":1066,"min":-12,"max":93,"longestLine":23,"domains":[["evaluate",42],["axis",56],["minimum",40],["rootsSum",20],["larger",30],["powerEq",9],["logValue",12],["ratioPow",36],["logEq",18],["logSum",27],["sin",11],["cos",11],["tan",72],["identity",72],["trigMix",49],["arithmetic",240],["geometric",12],["findStep",240],["arithSum",60],["geoSum",9]],"printed":1066},"college":{"templates":20,"tuples":4902,"min":-54,"max":98,"longestLine":22,"domains":[["vectorAdd",384],["dot",175],["trace",432],["matVec",252],["det",1764],["imag",64],["modSq",36],["complexReal",252],["draw",36],["independent",81],["slope",576],["quadraticD",25],["cubicD",40],["limit",8],["chain",180],["constantI",56],["linearI",12],["mixedI",49],["expect",144],["fundamental",336]],"printed":4902}}
+✔ Bounds, unknown grades, non-integers, tampered text/options, holes and malformed state are rejected (108.7171ms)
+✔ Menu seed fallback is bounded even with blocked storage or repeated draws. Hand input stays reproducible (33.0341ms)
+✔ All 20 read windows follow course timings without shrinking late in a run. Pause and boss operate at the original rates (13.4159ms)
+ℹ {"primary":[7,7,7,7,7,8,8,8,8,8,9,9,9,9,9,10,10,10,10,10],"junior":[7,7,7,7,7,9,9,9,9,9,10,10,10,10,10,12,12,12,12,12],"senior":[8,8,8,8,8,9,9,9,9,9,11,11,11,11,11,13,13,13,13,13],"college":[8,8,8,8,8,10,10,10,10,10,12,12,12,12,12,14,14,14,14,14],"classic":[5.923,4.771,4.771,4.771,4.771,5,5,5,5,5,5.229,5.229,5.229,5.229,5.229,5.457,5.457,5.457,5.457,5.457]}
+✔ Identical legacy questions. Per-grade tracks share combat schedules, use independent questions and preserve rewards and masks (644.9641ms)
+✔ Four grade routes with perfect and 15/20 play, repeated crossing, missed answers, stars, points, enemy phases and deterministic rerun (16886.794ms)
+ℹ {"primary":{"played":40,"wins":40,"minimumHP":100},"junior":{"played":40,"wins":40,"minimumHP":100},"senior":{"played":40,"wins":40,"minimumHP":100},"college":{"played":40,"wins":40,"minimumHP":100}}
+✔ Only two legal targets in all modes, including near zero, exact ties and bad input (11.2269ms)
+✔ Recover old continuous targets, survive pause and reset without restoring a midline (76.1526ms)
+✔ A legal change interpolates, crosses once and settles without overshoot or drift (61.9099ms)
+✔ Gate crossing uses the actual side, breaks an exact tie by selected lane, never pays twice (7.2833ms)
+✔ A math pair can credit only the chosen answer and never grants the sibling reward (5.8258ms)
+✔ Repeated center reversals at natural gate positions cannot skip a pair in any mode (427.0215ms)
+✔ 5.0.0 and 5.1.1 produce identical trajectories, states and outcomes for legal lane inputs (2640.4193ms)
+ℹ {"legalInputs":[{"mode":"normal","ticks":8414,"state":"victory","score":4776,"gates":36},{"mode":"endless","ticks":8758,"state":"playing","score":5754,"gates":34},{"mode":"math","ticks":9290,"state":"victory","score":4378,"gates":20}]}
+✔ 2,000 seeds · 40,000 questions independently checked for exactly one solution and two different lanes (760.3481ms)
+ℹ {"types":20,"questions":40000,"maxChars":14,"leftCorrect":20031,"largerCorrect":20005,"distinct":1134}
+✔ Worked examples are exact and use conventional grouping, indices and equations (0.5545ms)
+✔ Reject unsafe numeric domains, invalid schemas, duplicate or tampered options, and text injection (15.9546ms)
+✔ Question, option, enemy, crate and boss streams are seeded, reproducible and independent from classic play (135.8181ms)
+✔ Track respects reading time, safe approach, tier spacing and isolated boss HP for 200 seeds (92.6403ms)
+ℹ Standard seconds per decision after feedback 5.923, 4.771, 4.771, 4.771, 4.771, 5, 5, 5, 5, 5, 5.229, 5.229, 5.229, 5.229, 5.229, 5.457, 5.457, 5.457, 5.457, 5.457
+✔ Rewards double every third correct answer, break cleanly on a miss and reject non-finite stats (2.3717ms)
+✔ Original crossing semantics · one gate only, actual lane, preview lock, miss fairness, pause and replay (48.6748ms)
+✔ Default route · perfect play, missed choices, idle defeat, independent runs with identical steering (977.1336ms)
+ℹ [{"state":"victory","elapsedTime":147.25000000000932,"arrival":497,"score":4872,"correct":20},{"state":"victory","elapsedTime":169.1833333333601,"arrival":221,"score":4040,"correct":10},{"state":"defeat","elapsedTime":216.30000000006427,"arrival":220,"score":3233,"correct":11}]
+✔ 20 seeded routes · full marks and 15/20 both reach the finish with half-second boss reactions (6076.3328ms)
+ℹ {"idle":20,"idleWins":0,"additionalSeed":"星轨-TEST-2","correct":8,"stars":0,"state":"victory"}
+ℹ [{"right":20,"wins":20,"seconds":{"low":147.6,"high":151.6,"mean":149.7},"arrival":{"low":479,"high":507,"mean":491.5}},{"right":15,"wins":20,"seconds":{"low":153.4,"high":159.9,"mean":156.2},"arrival":{"low":331,"high":359,"mean":344.4}}]
+✔ Only unlocked music starts; scene and loop, pause offset, mute, background and volume (8.9322ms)
+✔ Returning to active scene cancels obsolete decode; late completion cannot leak or deadlock (20.3839ms)
+✔ resume shows 3, 2, 1 for at least a second each, ignores duplicate starts and stale timestamps (3.3011ms)
+✔ no skipped digits on stalled frames, no queued lane after cancel, full buffer after retry (1.0737ms)
+✔ normal remains byte-identical while paused, including preselection (79.9555ms)
+✔ endless remains byte-identical while paused, including preselection (15.762ms)
+✔ math remains byte-identical while paused, including preselection (13.7732ms)
+✔ Math gate evaluation covers all operations with integer floor >= 0 (3.0234ms)
+✔ Gate pair triggers strictly once and locks sibling gate across center line (16.0167ms)
+✔ Shootable negative gate upgrades into positive gate under fire (0.7267ms)
+✔ Same seed produces identical track generation and simulation state (136.2232ms)
+✔ Player clamps inside lane bounds and missed crates grant zero reward (3.9605ms)
+✔ Enemy archetypes behave distinctly (shield absorption, summoner spawning, rusher speed) (2.434ms)
+✔ Level fairness & balance across 20 seeds: no impossible gate pairs, smart bot wins reliably (5625.7108ms)
+✔ Defeat condition, 0-army recovery, and Endless mode boss cycling (72.1601ms)
+✔ Large army (500+ soldiers) preserves exact integer count and runs fast (72.3836ms)
+✔ V3.2 input controls: arrow keys, A/D, wheel up=right / down=left, continuous & micro wheel (0.7092ms)
+✔ V3.2 HTML, CSS, and JS assets declare matching cache-busted version strings (1.5784ms)
+✔ V4 original art, runtime atlases and provenance have identical SHA-256 (91.2102ms)
+✔ V4 and V5 normal runs match through combat, pause, death, win and/or the next giant (4957.7606ms)
+ℹ {"mode":"normal","runs":6,"totalTicks":69485,"ticks":8414,"classic":{"state":"victory","mode":"normal","seed":"STAR-2026","distance":2372,"elapsedTime":139.33333333333636,"finalArmy":2668,"peakArmy":2668,"heroHp":100,"heroMaxHp":100,"enemiesDefeated":136,"cratesBroken":22,"cratesMissed":0,"gatesPassed":36,"bestGateGain":1295,"bestGateLabel":"(+5)×2 (+1295)","bossesDefeated":1,"score":4776},"outcomes":[["victory",1],["defeat",0],["defeat",0],["victory",1],["defeat",0],["victory",1]]}
+✔ V4 and V5 endless runs match through combat, pause, death, win and/or the next giant (999.4218ms)
+ℹ {"mode":"endless","runs":6,"totalTicks":65442,"ticks":8758,"classic":{"state":"playing","mode":"endless","seed":"STAR-2026","distance":2448,"elapsedTime":145.16666666667433,"finalArmy":4293,"peakArmy":4293,"heroHp":100,"heroMaxHp":100,"enemiesDefeated":132,"cratesBroken":22,"cratesMissed":1,"gatesPassed":34,"bestGateGain":2058,"bestGateLabel":"×3 (+2058)","bossesDefeated":2,"score":5754},"outcomes":[["playing",2],["defeat",0],["defeat",0],["playing",2],["defeat",0],["playing",2]]}
+ℹ tests 50
+ℹ suites 0
+ℹ pass 50
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 18073.6283

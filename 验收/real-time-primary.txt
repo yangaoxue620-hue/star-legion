@@ -1,0 +1,4 @@
+primary 1 1.04 17 + 7
+primary 10 80.48 4 × 6 − 4
+primary 20 187.32 64 的 3/4 再减 3 得多少？
+PASS primary 4963 217.89

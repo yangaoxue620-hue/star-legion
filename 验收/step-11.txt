@@ -1,0 +1,16 @@
+Start modules-desktop
+open old entry modules-desktop
+preserved old timestamp modules-desktop {"old":"2026-12-28T01:55:21.932Z","copied":"2026-12-28T01:47:37.520Z","preflight":{"version":{"html":"5.0.2","css":"5.0.2","js":"5.0.2","matched":true},"http":["127.0.0.1 - - [28/Dec/2026 09:57:23] \"GET / HTTP/1.1\" 304 -\r"]}}
+modules-desktop PASS 42 versioned assets
+Start modules-mobile
+open old entry modules-mobile
+preserved old timestamp modules-mobile {"old":"2026-12-28T01:55:26.394Z","copied":"2026-12-28T01:47:37.520Z","preflight":{"version":{"html":"5.0.2","css":"5.0.2","js":"5.0.2","matched":true},"http":["127.0.0.1 - - [28/Dec/2026 09:57:29] \"GET /index.html HTTP/1.1\" 304 -\r"]}}
+modules-mobile PASS 42 versioned assets
+Start single-desktop
+open old entry single-desktop
+preserved old timestamp single-desktop {"old":"2026-12-28T01:55:32.280Z","copied":"2026-12-28T01:51:03.577Z","preflight":{"version":{"html":"5.0.2","css":"5.0.2","js":"5.0.2","matched":true},"http":["127.0.0.1 - - [28/Dec/2026 09:57:33] \"GET / HTTP/1.1\" 304 -\r"]}}
+single-desktop PASS 0 versioned assets
+Start single-mobile
+open old entry single-mobile
+preserved old timestamp single-mobile {"old":"2026-12-28T01:55:36.757Z","copied":"2026-12-28T01:51:03.577Z","preflight":{"version":{"html":"5.0.2","css":"5.0.2","js":"5.0.2","matched":true},"http":["127.0.0.1 - - [28/Dec/2026 09:57:39] \"GET /index.html HTTP/1.1\" 304 -\r"]}}
+single-mobile PASS 0 versioned assets

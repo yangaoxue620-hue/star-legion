@@ -1,0 +1,14 @@
+http startup, reloads, storage, settings, cancel, input, rotation and seed bounds PASS
+http primary 16/20 review, same-seed replay, 20/20, random replay, storage PASS
+http junior 16/20 review, same-seed replay, 20/20, random replay, storage PASS
+http senior 16/20 review, same-seed replay, 20/20, random replay, storage PASS
+http college 16/20 review, same-seed replay, 20/20, random replay, storage PASS
+http classic 16/20 review, same-seed replay, 20/20, random replay, storage PASS
+http PASS 26 seed events, 5 math tracks, victory and endless 2
+offline startup, reloads, storage, settings, cancel, input, rotation and seed bounds PASS
+offline primary 16/20 review, same-seed replay, 20/20, random replay, storage PASS
+offline junior 16/20 review, same-seed replay, 20/20, random replay, storage PASS
+offline senior 16/20 review, same-seed replay, 20/20, random replay, storage PASS
+offline college 16/20 review, same-seed replay, 20/20, random replay, storage PASS
+offline classic 16/20 review, same-seed replay, 20/20, random replay, storage PASS
+offline PASS 26 seed events, 5 math tracks, victory and endless 2
