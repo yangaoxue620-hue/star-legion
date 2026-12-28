@@ -1,0 +1,74 @@
+// V5.1.1 两处修复的定向冒烟。仅构造“距穿门一帧”的局面，恢复全程用真实时钟。
+import assert from 'node:assert/strict';
+import {withBrowser,sleep} from './browser-kit.mjs';
+import {controls,hash,fileURL,offline,shot,log,html,version} from './acceptance-kit.mjs';
+import {GAME_CONFIG} from '../src/config.js';
+const file=process.argv[2]||html;
+const r={date:new Date().toISOString(),sha256:hash(file),pass:false};
+await withBrowser(async({cdp:c})=>{
+  await c.send('Network.emulateNetworkConditions',offline);
+  r.browser=(await c.send('Browser.getVersion')).product;
+  await c.viewport(390,844,1,true);await c.navigate(fileURL(file));
+  assert.deepEqual(await c.eval('__GAME__.getVersionInfo()'),version);
+  assert.equal(await c.eval('navigator.onLine'),false);
+  const {click,type,value,start,state,select}=controls(c,true);
+  const text=id=>c.eval('document.getElementById("'+id+'").innerText');
+  await type('TEST-511');await select('primary');
+  await click('btn-grade-switch',270);await click('grade-junior');
+  assert.match(await text('btn-start'),/初中/);
+  await click('btn-settings',420);assert.match(await text('settings-grade'),/初中/);
+  await click('settings-grade',270);await click('grade-cancel');
+  assert.equal(await c.eval('document.getElementById("menu-dialog").open'),true);
+  await click('settings-grade',265);await click('grade-senior');
+  assert.equal(await value(),'TEST-511');assert.match(await text('btn-start'),/高中/);
+  await shot(c,'smoke-511-home',40);
+  await start();assert.equal(await c.eval('__GAME__.sim.math.grade'),'senior');
+  r.setup=await c.eval(`(()=>{
+    const s=__GAME__.sim,q=s.math.questions[0],lane=q.options.indexOf(q.answer);
+    const gate=q.z-${GAME_CONFIG.GATES.TRIGGER_Z_TOLERANCE},step=${GAME_CONFIG.ROAD.BASE_SPEED*GAME_CONFIG.FIXED_DT};
+    s.setTargetLane(1-lane);
+    for(let i=0;i<550 && s.distance+step<gate;i++)s.step();
+    document.getElementById('btn-pause').click();
+    return {lane,actual:s.getActiveLane(),distance:s.distance,step,gate};
+  })()`);
+  assert.equal(r.setup.actual,1-r.setup.lane);
+  assert.ok(r.setup.distance<r.setup.gate && r.setup.distance+r.setup.step>=r.setup.gate);
+  await state('paused');await sleep(400);
+  await c.eval(`(()=>{
+    const s=__GAME__.sim, saved=JSON.stringify(s);
+    const el=id=>document.getElementById(id);
+    window.samples=[];
+    new MutationObserver(()=>{
+      const state=document.body.dataset.state;
+      samples.push({state,n:el('resume-number').innerText,t:performance.now(),frozen:JSON.stringify(s)===saved,
+        hp:s.player.hp,distance:s.distance,time:s.time,answers:s.math?.history.length??null,music:__GAME__.music.status().playing});
+    }).observe(document.body,{attributes:true,attributeFilter:['data-state']});
+    new MutationObserver(()=>samples.push({state:'digit',n:el('resume-number').innerText,t:performance.now(),frozen:JSON.stringify(s)===saved})).observe(el('resume-number'),{childList:true});
+    window.checkFrozen=()=>JSON.stringify(s)===saved;
+  })()`);
+  const point=await c.center('btn-resume');
+  await click(point,80);await state('countdown');await click(point,45);
+  await click(r.setup.lane?'answer-right':'answer-left',30);
+  assert.equal(await c.eval('checkFrozen()'),true);
+  await shot(c,'smoke-511-count',20);await state('playing');
+  await c.waitFor('__GAME__.sim.math.history.length===1');
+  r.trace=await c.eval('samples');r.correct=await c.eval('__GAME__.sim.math.correct');
+  const events=r.trace.filter(x=>x.state==='digit'), end=r.trace.find(x=>x.state==='playing');
+  assert.deepEqual(events.map(x=>x.n),['3','2','1']);assert.ok(events.every(x=>x.frozen));
+  r.duration=end.t-events[0].t;assert.ok(r.duration>2950);
+  assert.equal(end.answers,0);assert.equal(end.distance,r.setup.distance);assert.equal(r.correct,1);
+  await click('btn-pause',400);await click('btn-resume');await state('countdown');
+  await click('btn-pause',425);await state('paused');
+  await c.viewport(568,320,1,true);await sleep(220);await shot(c,'smoke-511-landscape',0);
+  await click('btn-back-menu');await state('ready');
+  assert.notEqual(await value(),'TEST-511');await click('btn-grade-switch',255);await click('grade-college');
+  assert.match(await text('btn-start'),/大学/);
+  await c.viewport(1280,720,1,false);await sleep(170);
+  const pc=controls(c,false);await pc.click('mode-endless');await pc.start();
+  await c.key('KeyP','p');await state('paused');await c.key('Space',' ');await state('countdown');
+  await c.key('Escape');await state('paused');await c.key('KeyP','p');await state('countdown');
+  await c.key('ArrowRight');await state('playing');
+  assert.equal(await c.eval('__GAME__.sim.getActiveLane()'),1);
+  r.keyboard='P / Space / Escape / P / ArrowRight';r.errors=c.errors;
+},{serve:false});
+r.pass=true;log('mobile-smoke',r);console.log('PASS',r.browser,r.duration,'ms',r.setup,'correct',r.correct);
