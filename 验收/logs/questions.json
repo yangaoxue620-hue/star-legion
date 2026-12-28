@@ -1,0 +1,837 @@
+{
+  "version": "5.1.1",
+  "started": "2026-12-28T01:51:21.990Z",
+  "node": "v24.16.0",
+  "seedsPerGrade": 20000,
+  "grades": {
+    "primary": {
+      "questions": 400000,
+      "byTier": [
+        100000,
+        100000,
+        100000,
+        100000
+      ],
+      "byPosition": [
+        20000,
+        20000,
+        20000,
+        20000,
+        20000,
+        20000,
+        20000,
+        20000,
+        20000,
+        20000,
+        20000,
+        20000,
+        20000,
+        20000,
+        20000,
+        20000,
+        20000,
+        20000,
+        20000,
+        20000
+      ],
+      "left": 199582,
+      "bigger": 198234,
+      "lowest": 1,
+      "highest": 98,
+      "longestRun": 3,
+      "sample": [
+        {
+          "grade": "primary",
+          "number": 1,
+          "tier": 1,
+          "problem": {
+            "type": "sum",
+            "args": [
+              8,
+              8
+            ]
+          },
+          "text": "8 + 8",
+          "answer": 16,
+          "hint": "从 8 向后数 8 个数",
+          "topic": "加法",
+          "solution": "正解 16\n从 8 向后数 8 个数",
+          "options": [
+            16,
+            14
+          ]
+        },
+        {
+          "grade": "primary",
+          "number": 5,
+          "tier": 1,
+          "problem": {
+            "type": "missing",
+            "args": [
+              6,
+              8
+            ]
+          },
+          "text": "□ + 6 = 14",
+          "answer": 8,
+          "hint": "用和 14 减去 6",
+          "topic": "填空",
+          "solution": "正解 8\n用和 14 减去 6",
+          "options": [
+            7,
+            8
+          ]
+        },
+        {
+          "grade": "primary",
+          "number": 6,
+          "tier": 2,
+          "problem": {
+            "type": "order",
+            "args": [
+              7,
+              6,
+              3
+            ]
+          },
+          "text": "7 + 6 × 3",
+          "answer": 25,
+          "hint": "先乘得 18，再加 7",
+          "topic": "先乘后加",
+          "solution": "正解 25\n先乘得 18，再加 7",
+          "options": [
+            26,
+            25
+          ]
+        },
+        {
+          "grade": "primary",
+          "number": 11,
+          "tier": 3,
+          "problem": {
+            "type": "mean",
+            "args": [
+              13,
+              4
+            ]
+          },
+          "text": "9、17 的平均数",
+          "answer": 13,
+          "hint": "把和 26 除以 2",
+          "topic": "平均数",
+          "solution": "正解 13\n把和 26 除以 2",
+          "options": [
+            10,
+            13
+          ]
+        },
+        {
+          "grade": "primary",
+          "number": 16,
+          "tier": 4,
+          "problem": {
+            "type": "percent",
+            "args": [
+              2,
+              7
+            ]
+          },
+          "text": "28 的 25%",
+          "answer": 7,
+          "hint": "先乘 25，再除以 100",
+          "topic": "百分数",
+          "solution": "正解 7\n先乘 25，再除以 100",
+          "options": [
+            8,
+            7
+          ]
+        },
+        {
+          "grade": "primary",
+          "number": 20,
+          "tier": 4,
+          "problem": {
+            "type": "leftOver",
+            "args": [
+              7,
+              3
+            ]
+          },
+          "text": "56 的 3/4\n再减 3 得多少？",
+          "answer": 39,
+          "hint": "先算 56 ÷ 4 × 3 = 42",
+          "topic": "分两步算",
+          "solution": "正解 39\n先算 56 ÷ 4 × 3 = 42",
+          "options": [
+            34,
+            39
+          ]
+        }
+      ],
+      "distinctPrompts": 1858,
+      "reproducibilityDigest": "7f328481e3a95b9a6aad0a940565f63351f17060f9de972d3826f038e0312e0a"
+    },
+    "junior": {
+      "questions": 400000,
+      "byTier": [
+        100000,
+        100000,
+        100000,
+        100000
+      ],
+      "byPosition": [
+        20000,
+        20000,
+        20000,
+        20000,
+        20000,
+        20000,
+        20000,
+        20000,
+        20000,
+        20000,
+        20000,
+        20000,
+        20000,
+        20000,
+        20000,
+        20000,
+        20000,
+        20000,
+        20000,
+        20000
+      ],
+      "left": 200247,
+      "bigger": 199836,
+      "lowest": -81,
+      "highest": 77,
+      "longestRun": 3,
+      "sample": [
+        {
+          "grade": "junior",
+          "number": 1,
+          "tier": 1,
+          "problem": {
+            "type": "signed",
+            "args": [
+              8,
+              12
+            ]
+          },
+          "text": "−8 + 12",
+          "answer": 4,
+          "hint": "等于 12 − 8",
+          "topic": "有理数",
+          "solution": "正解 4\n等于 12 − 8",
+          "options": [
+            3,
+            4
+          ]
+        },
+        {
+          "grade": "junior",
+          "number": 5,
+          "tier": 1,
+          "problem": {
+            "type": "negPow",
+            "args": [
+              7,
+              4
+            ]
+          },
+          "text": "(−7)² − 4",
+          "answer": 45,
+          "hint": "负数的平方为正，先算出 49",
+          "topic": "有理数乘方",
+          "solution": "正解 45\n负数的平方为正，先算出 49",
+          "options": [
+            42,
+            45
+          ]
+        },
+        {
+          "grade": "junior",
+          "number": 6,
+          "tier": 2,
+          "problem": {
+            "type": "translate",
+            "args": [
+              9,
+              9
+            ]
+          },
+          "text": "x − 9 = 9",
+          "answer": 18,
+          "hint": "两边都加 9",
+          "topic": "求 x",
+          "solution": "正解 18\n两边都加 9",
+          "options": [
+            19,
+            18
+          ]
+        },
+        {
+          "grade": "junior",
+          "number": 11,
+          "tier": 3,
+          "problem": {
+            "type": "sqrt",
+            "args": [
+              11
+            ]
+          },
+          "text": "√121",
+          "answer": 11,
+          "hint": "取非负值，11² = 121",
+          "topic": "算术平方根",
+          "solution": "正解 11\n取非负值，11² = 121",
+          "options": [
+            13,
+            11
+          ]
+        },
+        {
+          "grade": "junior",
+          "number": 16,
+          "tier": 4,
+          "problem": {
+            "type": "line",
+            "args": [
+              6,
+              3,
+              6
+            ]
+          },
+          "text": "y = 6x − 3\nx = −6，求 y",
+          "answer": -39,
+          "hint": "先算 6 × (−6)，再减 3",
+          "topic": "一次函数",
+          "solution": "正解 -39\n先算 6 × (−6)，再减 3",
+          "options": [
+            -39,
+            -41
+          ]
+        },
+        {
+          "grade": "junior",
+          "number": 20,
+          "tier": 4,
+          "problem": {
+            "type": "radicalX",
+            "args": [
+              2,
+              5,
+              6
+            ]
+          },
+          "text": "2x + √25 = 17",
+          "answer": 6,
+          "hint": "先减去根式的值 5，再除以 2",
+          "topic": "根式求 x",
+          "solution": "正解 6\n先减去根式的值 5，再除以 2",
+          "options": [
+            6,
+            8
+          ]
+        }
+      ],
+      "distinctPrompts": 2027,
+      "reproducibilityDigest": "118fd2c5fae019e8e6a23350dbb7e6d38f29131a68bad8f61bcd26fd759bc45b"
+    },
+    "senior": {
+      "questions": 400000,
+      "byTier": [
+        100000,
+        100000,
+        100000,
+        100000
+      ],
+      "byPosition": [
+        20000,
+        20000,
+        20000,
+        20000,
+        20000,
+        20000,
+        20000,
+        20000,
+        20000,
+        20000,
+        20000,
+        20000,
+        20000,
+        20000,
+        20000,
+        20000,
+        20000,
+        20000,
+        20000,
+        20000
+      ],
+      "left": 199911,
+      "bigger": 199583,
+      "lowest": -12,
+      "highest": 93,
+      "longestRun": 3,
+      "sample": [
+        {
+          "grade": "senior",
+          "number": 1,
+          "tier": 1,
+          "problem": {
+            "type": "evaluate",
+            "args": [
+              2,
+              3
+            ]
+          },
+          "text": "f(x) = x² + 3\n求 f(−2)",
+          "answer": 7,
+          "hint": "先算 (−2)² = 4",
+          "topic": "函数求值",
+          "solution": "正解 7\n先算 (−2)² = 4",
+          "options": [
+            8,
+            7
+          ]
+        },
+        {
+          "grade": "senior",
+          "number": 5,
+          "tier": 1,
+          "problem": {
+            "type": "larger",
+            "args": [
+              2,
+              4
+            ]
+          },
+          "text": "x² − 8x + 12 = 0\n求较大根",
+          "answer": 6,
+          "hint": "因式分解为 (x − 2)(x − 6) = 0",
+          "topic": "较大实根",
+          "solution": "正解 6\n因式分解为 (x − 2)(x − 6) = 0",
+          "options": [
+            4,
+            6
+          ]
+        },
+        {
+          "grade": "senior",
+          "number": 6,
+          "tier": 2,
+          "problem": {
+            "type": "powerEq",
+            "args": [
+              2,
+              4
+            ]
+          },
+          "text": "2ˣ = 16",
+          "answer": 4,
+          "hint": "2⁴ = 16",
+          "topic": "指数求 x",
+          "solution": "正解 4\n2⁴ = 16",
+          "options": [
+            3,
+            4
+          ]
+        },
+        {
+          "grade": "senior",
+          "number": 11,
+          "tier": 3,
+          "problem": {
+            "type": "sin",
+            "args": [
+              12
+            ]
+          },
+          "text": "24 × sin 30°",
+          "answer": 12,
+          "hint": "sin 30° = 1/2",
+          "topic": "正弦",
+          "solution": "正解 12\nsin 30° = 1/2",
+          "options": [
+            17,
+            12
+          ]
+        },
+        {
+          "grade": "senior",
+          "number": 16,
+          "tier": 4,
+          "problem": {
+            "type": "arithmetic",
+            "args": [
+              4,
+              3,
+              5
+            ]
+          },
+          "text": "首项 4，公差 3\n第 5 项是多少？",
+          "answer": 16,
+          "hint": "在首项上加 4 个公差",
+          "topic": "等差数列",
+          "solution": "正解 16\n在首项上加 4 个公差",
+          "options": [
+            16,
+            21
+          ]
+        },
+        {
+          "grade": "senior",
+          "number": 20,
+          "tier": 4,
+          "problem": {
+            "type": "geoSum",
+            "args": [
+              3,
+              2,
+              3
+            ]
+          },
+          "text": "首项 3，公比 2\n求前 3 项和",
+          "answer": 21,
+          "hint": "公比为 2，求和为 3 × (2³ − 1)",
+          "topic": "等比求和",
+          "solution": "正解 21\n公比为 2，求和为 3 × (2³ − 1)",
+          "options": [
+            21,
+            25
+          ]
+        }
+      ],
+      "distinctPrompts": 1066,
+      "reproducibilityDigest": "fdeb8c41b5db69d1708f02ce1b572572fd04dc4fc57081afa8307b3ac12b801d"
+    },
+    "college": {
+      "questions": 400000,
+      "byTier": [
+        100000,
+        100000,
+        100000,
+        100000
+      ],
+      "byPosition": [
+        20000,
+        20000,
+        20000,
+        20000,
+        20000,
+        20000,
+        20000,
+        20000,
+        20000,
+        20000,
+        20000,
+        20000,
+        20000,
+        20000,
+        20000,
+        20000,
+        20000,
+        20000,
+        20000,
+        20000
+      ],
+      "left": 199800,
+      "bigger": 199965,
+      "lowest": -54,
+      "highest": 98,
+      "longestRun": 3,
+      "sample": [
+        {
+          "grade": "college",
+          "number": 1,
+          "tier": 1,
+          "problem": {
+            "type": "vectorAdd",
+            "args": [
+              9,
+              4,
+              4
+            ]
+          },
+          "text": "(9, 4) + (4, 2)\n求第一分量",
+          "answer": 13,
+          "hint": "对应分量相加，只看两个横坐标",
+          "topic": "向量相加",
+          "solution": "正解 13\n对应分量相加，只看两个横坐标",
+          "options": [
+            13,
+            12
+          ]
+        },
+        {
+          "grade": "college",
+          "number": 5,
+          "tier": 1,
+          "problem": {
+            "type": "det",
+            "args": [
+              6,
+              6,
+              5,
+              3
+            ]
+          },
+          "text": "A = [[6, 6], [5, 3]]\n求行列式 det A",
+          "answer": -12,
+          "hint": "主对角线乘积减副对角线乘积，得 18 − 30",
+          "topic": "行列式",
+          "solution": "正解 -12\n主对角线乘积减副对角线乘积，得 18 − 30",
+          "options": [
+            -12,
+            -15
+          ]
+        },
+        {
+          "grade": "college",
+          "number": 6,
+          "tier": 2,
+          "problem": {
+            "type": "imag",
+            "args": [
+              4,
+              4
+            ]
+          },
+          "text": "(4 + 4i)i 的虚部",
+          "answer": 4,
+          "hint": "i² = −1，化简为 −4 + 4i",
+          "topic": "复数虚部",
+          "solution": "正解 4\ni² = −1，化简为 −4 + 4i",
+          "options": [
+            3,
+            4
+          ]
+        },
+        {
+          "grade": "college",
+          "number": 11,
+          "tier": 3,
+          "problem": {
+            "type": "slope",
+            "args": [
+              4,
+              9,
+              7
+            ]
+          },
+          "text": "f(x) = 4x + 9\n求 f′(7)",
+          "answer": 4,
+          "hint": "一次函数的导数等于斜率",
+          "topic": "导数",
+          "solution": "正解 4\n一次函数的导数等于斜率",
+          "options": [
+            4,
+            2
+          ]
+        },
+        {
+          "grade": "college",
+          "number": 16,
+          "tier": 4,
+          "problem": {
+            "type": "constantI",
+            "args": [
+              3,
+              6
+            ]
+          },
+          "text": "∫₀⁶ 3 dx",
+          "answer": 18,
+          "hint": "矩形高 3、宽 6，面积为高乘宽",
+          "topic": "定积分",
+          "solution": "正解 18\n矩形高 3、宽 6，面积为高乘宽",
+          "options": [
+            18,
+            15
+          ]
+        },
+        {
+          "grade": "college",
+          "number": 20,
+          "tier": 4,
+          "problem": {
+            "type": "fundamental",
+            "args": [
+              6,
+              3,
+              6
+            ]
+          },
+          "text": "F(x) = ∫₀ˣ (6t + 3) dt\n求 F′(6)",
+          "answer": 39,
+          "hint": "微积分基本定理给出 F′(x) = 6x + 3",
+          "topic": "变上限积分",
+          "solution": "正解 39\n微积分基本定理给出 F′(x) = 6x + 3",
+          "options": [
+            43,
+            39
+          ]
+        }
+      ],
+      "distinctPrompts": 4902,
+      "reproducibilityDigest": "4d917cb33783d8cd13497df3d685ccc44d64c3122fcc6901a5c306792eaf59dc"
+    },
+    "classic": {
+      "questions": 400000,
+      "byTier": [
+        100000,
+        100000,
+        100000,
+        100000
+      ],
+      "byPosition": [
+        20000,
+        20000,
+        20000,
+        20000,
+        20000,
+        20000,
+        20000,
+        20000,
+        20000,
+        20000,
+        20000,
+        20000,
+        20000,
+        20000,
+        20000,
+        20000,
+        20000,
+        20000,
+        20000,
+        20000
+      ],
+      "left": 200077,
+      "bigger": 200306,
+      "lowest": 3,
+      "highest": 92,
+      "longestRun": 3,
+      "sample": [
+        {
+          "number": 1,
+          "tier": 1,
+          "problem": {
+            "type": "add",
+            "a": 11,
+            "b": 9,
+            "c": 0
+          },
+          "text": "11 + 9",
+          "answer": 20,
+          "solution": "11 + 9 = 20",
+          "hint": "11 + 9 = 20",
+          "equation": false,
+          "options": [
+            16,
+            20
+          ]
+        },
+        {
+          "number": 5,
+          "tier": 1,
+          "problem": {
+            "type": "priority",
+            "a": 4,
+            "b": 4,
+            "c": 4
+          },
+          "text": "4 + 4 × 4",
+          "answer": 20,
+          "solution": "4 + 4 × 4 = 20",
+          "hint": "先乘，4 × 4 = 16",
+          "equation": false,
+          "options": [
+            18,
+            20
+          ]
+        },
+        {
+          "number": 6,
+          "tier": 2,
+          "problem": {
+            "type": "brackets",
+            "a": 2,
+            "b": 4,
+            "c": 4
+          },
+          "text": "(2 + 4) × 4",
+          "answer": 24,
+          "solution": "(2 + 4) × 4 = 24",
+          "hint": "先算括号，2 + 4 = 6",
+          "equation": false,
+          "options": [
+            22,
+            24
+          ]
+        },
+        {
+          "number": 11,
+          "tier": 3,
+          "problem": {
+            "type": "shift",
+            "a": 4,
+            "b": 15,
+            "c": 0
+          },
+          "text": "x + 4 = 15",
+          "answer": 11,
+          "solution": "x = 11",
+          "hint": "两边都减 4",
+          "equation": true,
+          "options": [
+            10,
+            11
+          ]
+        },
+        {
+          "number": 16,
+          "tier": 4,
+          "problem": {
+            "type": "log",
+            "a": 2,
+            "b": 8,
+            "c": 0
+          },
+          "text": "log₂(8)",
+          "answer": 3,
+          "solution": "log₂(8) = 3",
+          "hint": "2³ = 8，指数为 3",
+          "equation": false,
+          "options": [
+            1,
+            3
+          ]
+        },
+        {
+          "number": 20,
+          "tier": 4,
+          "problem": {
+            "type": "powerRoot",
+            "a": 2,
+            "b": 4,
+            "c": 36
+          },
+          "text": "2 × (4² − √36)",
+          "answer": 20,
+          "solution": "2 × (4² − √36) = 20",
+          "hint": "括号内为 16 − 6 = 10",
+          "equation": false,
+          "options": [
+            22,
+            20
+          ]
+        }
+      ],
+      "distinctPrompts": 1134,
+      "reproducibilityDigest": "2e3f2f272d539a80a77764745e64b82521e35a74839b6f0fd8a1426c97c0051c"
+    }
+  },
+  "total": 2000000,
+  "pass": true,
+  "elapsedMs": 21903
+}

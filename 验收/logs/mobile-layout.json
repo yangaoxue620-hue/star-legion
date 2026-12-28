@@ -1,0 +1,3145 @@
+{
+  "date": "2026-12-28T01:51:58.565Z",
+  "sha256": "dab51972fd44017c29e00a36b1c6850f30a0992bffa45f3e49c5b13ecbdf003b",
+  "checks": [
+    {
+      "key": "390x844",
+      "top": 0,
+      "bottom": 0,
+      "touch": true,
+      "checks": {
+        "home": {
+          "errors": [],
+          "rects": {
+            "mode-math": [
+              142,
+              580,
+              107,
+              47
+            ],
+            "btn-start": [
+              36,
+              656,
+              213,
+              73
+            ],
+            "btn-grade-switch": [
+              262,
+              656,
+              92,
+              73
+            ]
+          }
+        },
+        "settings": {
+          "errors": [],
+          "rects": {
+            "settings-grade": [
+              41,
+              149,
+              308,
+              55
+            ],
+            "btn-close": [
+              332,
+              79,
+              42,
+              42
+            ]
+          }
+        },
+        "picker": {
+          "errors": [],
+          "rects": {
+            "grade-primary": [
+              33,
+              248,
+              157,
+              147
+            ],
+            "grade-junior": [
+              200,
+              248,
+              157,
+              147
+            ],
+            "grade-senior": [
+              33,
+              404,
+              157,
+              147
+            ],
+            "grade-college": [
+              200,
+              404,
+              157,
+              147
+            ],
+            "grade-classic": [
+              33,
+              561,
+              324,
+              52
+            ],
+            "grade-cancel": [
+              316,
+              182,
+              44,
+              44
+            ]
+          }
+        },
+        "paused": {
+          "errors": [],
+          "rects": {
+            "btn-resume": [
+              45,
+              525,
+              300,
+              52
+            ],
+            "btn-restart-pause": [
+              45,
+              597,
+              300,
+              43
+            ],
+            "btn-back-menu": [
+              45,
+              650,
+              300,
+              43
+            ]
+          }
+        },
+        "count": {
+          "errors": [],
+          "rects": {
+            "resume-count": [
+              142,
+              319,
+              105,
+              105
+            ],
+            "btn-pause": [
+              341,
+              18,
+              41,
+              41
+            ],
+            "btn-restart-top": [
+              295,
+              18,
+              41,
+              41
+            ],
+            "answer-left": [
+              18,
+              140,
+              61,
+              44
+            ],
+            "answer-right": [
+              312,
+              140,
+              61,
+              44
+            ],
+            "btn-lane-left": [
+              12,
+              783,
+              69,
+              44
+            ],
+            "btn-lane-right": [
+              309,
+              783,
+              69,
+              44
+            ],
+            "resume-lane": [
+              157,
+              796,
+              76,
+              19
+            ]
+          }
+        }
+      }
+    },
+    {
+      "key": "320x568",
+      "top": 0,
+      "bottom": 0,
+      "touch": true,
+      "checks": {
+        "home": {
+          "errors": [],
+          "rects": {
+            "mode-math": [
+              115,
+              389,
+              89,
+              33
+            ],
+            "btn-start": [
+              27,
+              442,
+              179,
+              52
+            ],
+            "btn-grade-switch": [
+              216,
+              442,
+              77,
+              52
+            ]
+          }
+        },
+        "settings": {
+          "errors": [],
+          "rects": {
+            "settings-grade": [
+              37,
+              86,
+              246,
+              54
+            ],
+            "btn-close": [
+              266,
+              27,
+              42,
+              42
+            ]
+          }
+        },
+        "picker": {
+          "errors": [],
+          "rects": {
+            "grade-primary": [
+              31,
+              112,
+              124,
+              144
+            ],
+            "grade-junior": [
+              165,
+              112,
+              124,
+              144
+            ],
+            "grade-senior": [
+              31,
+              266,
+              124,
+              144
+            ],
+            "grade-college": [
+              165,
+              266,
+              124,
+              144
+            ],
+            "grade-classic": [
+              31,
+              421,
+              257,
+              52
+            ],
+            "grade-cancel": [
+              248,
+              46,
+              44,
+              44
+            ]
+          }
+        },
+        "paused": {
+          "errors": [],
+          "rects": {
+            "btn-resume": [
+              40,
+              358,
+              239,
+              39
+            ],
+            "btn-restart-pause": [
+              40,
+              417,
+              239,
+              40
+            ],
+            "btn-back-menu": [
+              40,
+              467,
+              239,
+              40
+            ]
+          }
+        },
+        "count": {
+          "errors": [],
+          "rects": {
+            "resume-count": [
+              117,
+              207,
+              85,
+              85
+            ],
+            "btn-pause": [
+              278,
+              13,
+              35,
+              35
+            ],
+            "btn-restart-top": [
+              239,
+              13,
+              35,
+              35
+            ],
+            "answer-left": [
+              15,
+              117,
+              50,
+              44
+            ],
+            "answer-right": [
+              255,
+              117,
+              50,
+              44
+            ],
+            "btn-lane-left": [
+              10,
+              513,
+              67,
+              44
+            ],
+            "btn-lane-right": [
+              244,
+              513,
+              67,
+              44
+            ],
+            "resume-lane": [
+              128,
+              527,
+              64,
+              16
+            ]
+          }
+        }
+      }
+    },
+    {
+      "key": "568x320",
+      "top": 0,
+      "bottom": 0,
+      "touch": true,
+      "checks": {
+        "home": {
+          "errors": [],
+          "rects": {
+            "mode-math": [
+              106,
+              160,
+              73,
+              28
+            ],
+            "btn-start": [
+              34,
+              204,
+              145,
+              43
+            ],
+            "btn-grade-switch": [
+              188,
+              204,
+              63,
+              44
+            ]
+          }
+        },
+        "settings": {
+          "errors": [],
+          "rects": {
+            "settings-grade": [
+              81,
+              81,
+              406,
+              54
+            ],
+            "btn-close": [
+              470,
+              22,
+              42,
+              42
+            ]
+          }
+        },
+        "picker": {
+          "errors": [],
+          "rects": {
+            "grade-primary": [
+              32,
+              85,
+              119,
+              122
+            ],
+            "grade-junior": [
+              160,
+              85,
+              119,
+              122
+            ],
+            "grade-senior": [
+              289,
+              85,
+              119,
+              122
+            ],
+            "grade-college": [
+              418,
+              85,
+              119,
+              122
+            ],
+            "grade-classic": [
+              32,
+              217,
+              505,
+              44
+            ],
+            "grade-cancel": [
+              496,
+              29,
+              44,
+              44
+            ]
+          }
+        },
+        "paused": {
+          "errors": [],
+          "rects": {
+            "btn-resume": [
+              128,
+              222,
+              136,
+              44
+            ],
+            "btn-restart-pause": [
+              272,
+              222,
+              109,
+              44
+            ],
+            "btn-back-menu": [
+              388,
+              222,
+              109,
+              44
+            ]
+          }
+        },
+        "count": {
+          "errors": [],
+          "rects": {
+            "resume-count": [
+              256,
+              126,
+              56,
+              56
+            ],
+            "btn-pause": [
+              274,
+              7,
+              30,
+              30
+            ],
+            "btn-restart-top": [
+              239,
+              7,
+              30,
+              30
+            ],
+            "answer-left": [
+              75,
+              59,
+              52,
+              44
+            ],
+            "answer-right": [
+              441,
+              59,
+              52,
+              44
+            ],
+            "btn-lane-left": [
+              20,
+              266,
+              70,
+              44
+            ],
+            "btn-lane-right": [
+              478,
+              266,
+              70,
+              44
+            ],
+            "resume-lane": [
+              252,
+              280,
+              64,
+              16
+            ]
+          }
+        }
+      }
+    },
+    {
+      "key": "844x390",
+      "top": 0,
+      "bottom": 0,
+      "touch": true,
+      "checks": {
+        "home": {
+          "errors": [],
+          "rects": {
+            "mode-math": [
+              167,
+              206,
+              89,
+              28
+            ],
+            "btn-start": [
+              79,
+              253,
+              177,
+              47
+            ],
+            "btn-grade-switch": [
+              267,
+              253,
+              77,
+              47
+            ]
+          }
+        },
+        "settings": {
+          "errors": [],
+          "rects": {
+            "settings-grade": [
+              219,
+              83,
+              406,
+              54
+            ],
+            "btn-close": [
+              608,
+              24,
+              42,
+              42
+            ]
+          }
+        },
+        "picker": {
+          "errors": [],
+          "rects": {
+            "grade-primary": [
+              98,
+              118,
+              155,
+              125
+            ],
+            "grade-junior": [
+              263,
+              118,
+              155,
+              125
+            ],
+            "grade-senior": [
+              427,
+              118,
+              155,
+              125
+            ],
+            "grade-college": [
+              592,
+              118,
+              155,
+              125
+            ],
+            "grade-classic": [
+              98,
+              253,
+              648,
+              44
+            ],
+            "grade-cancel": [
+              706,
+              62,
+              44,
+              44
+            ]
+          }
+        },
+        "paused": {
+          "errors": [],
+          "rects": {
+            "btn-resume": [
+              324,
+              257,
+              157,
+              44
+            ],
+            "btn-restart-pause": [
+              489,
+              257,
+              126,
+              44
+            ],
+            "btn-back-menu": [
+              623,
+              257,
+              126,
+              44
+            ]
+          }
+        },
+        "count": {
+          "errors": [],
+          "rects": {
+            "resume-count": [
+              391,
+              156,
+              62,
+              62
+            ],
+            "btn-pause": [
+              408,
+              7,
+              30,
+              30
+            ],
+            "btn-restart-top": [
+              374,
+              7,
+              30,
+              30
+            ],
+            "answer-left": [
+              213,
+              59,
+              52,
+              44
+            ],
+            "answer-right": [
+              579,
+              59,
+              52,
+              44
+            ],
+            "btn-lane-left": [
+              30,
+              336,
+              70,
+              44
+            ],
+            "btn-lane-right": [
+              744,
+              336,
+              70,
+              44
+            ],
+            "resume-lane": [
+              390,
+              350,
+              64,
+              16
+            ]
+          }
+        }
+      }
+    },
+    {
+      "key": "1366x768",
+      "top": 0,
+      "bottom": 0,
+      "touch": false,
+      "checks": {
+        "home": {
+          "errors": [],
+          "rects": {
+            "mode-math": [
+              272,
+              400,
+              143,
+              48
+            ],
+            "btn-start": [
+              131,
+              478,
+              285,
+              80
+            ],
+            "btn-grade-switch": [
+              432,
+              478,
+              123,
+              80
+            ]
+          }
+        },
+        "settings": {
+          "errors": [],
+          "rects": {
+            "settings-grade": [
+              487,
+              104,
+              392,
+              57
+            ],
+            "btn-close": [
+              869,
+              39,
+              42,
+              42
+            ]
+          }
+        },
+        "picker": {
+          "errors": [],
+          "rects": {
+            "grade-primary": [
+              446,
+              202,
+              230,
+              166
+            ],
+            "grade-junior": [
+              690,
+              202,
+              230,
+              166
+            ],
+            "grade-senior": [
+              446,
+              382,
+              230,
+              166
+            ],
+            "grade-college": [
+              690,
+              382,
+              230,
+              166
+            ],
+            "grade-classic": [
+              446,
+              562,
+              474,
+              58
+            ],
+            "grade-cancel": [
+              883,
+              113,
+              44,
+              44
+            ]
+          }
+        },
+        "paused": {
+          "errors": [],
+          "rects": {
+            "btn-resume": [
+              528,
+              486,
+              310,
+              56
+            ],
+            "btn-restart-pause": [
+              528,
+              564,
+              310,
+              46
+            ],
+            "btn-back-menu": [
+              528,
+              622,
+              310,
+              46
+            ]
+          }
+        },
+        "count": {
+          "errors": [],
+          "rects": {
+            "resume-count": [
+              625,
+              280,
+              115,
+              115
+            ],
+            "btn-pause": [
+              967,
+              18,
+              46,
+              46
+            ],
+            "btn-restart-top": [
+              914,
+              18,
+              46,
+              46
+            ],
+            "answer-left": [
+              456,
+              154,
+              63,
+              44
+            ],
+            "answer-right": [
+              847,
+              154,
+              63,
+              44
+            ],
+            "btn-lane-left": [
+              403,
+              707,
+              86,
+              46
+            ],
+            "btn-lane-right": [
+              877,
+              707,
+              86,
+              46
+            ],
+            "resume-lane": [
+              648,
+              721,
+              69,
+              17
+            ]
+          }
+        }
+      }
+    },
+    {
+      "key": "360x640",
+      "top": 0,
+      "bottom": 0,
+      "touch": true,
+      "checks": {
+        "home": {
+          "errors": [],
+          "rects": {
+            "mode-math": [
+              130,
+              455,
+              101,
+              33
+            ],
+            "btn-start": [
+              30,
+              510,
+              201,
+              52
+            ],
+            "btn-grade-switch": [
+              243,
+              510,
+              87,
+              52
+            ]
+          }
+        },
+        "settings": {
+          "errors": [],
+          "rects": {
+            "settings-grade": [
+              39,
+              88,
+              281,
+              55
+            ],
+            "btn-close": [
+              304,
+              29,
+              42,
+              42
+            ]
+          }
+        },
+        "picker": {
+          "errors": [],
+          "rects": {
+            "grade-primary": [
+              32,
+              147,
+              143,
+              145
+            ],
+            "grade-junior": [
+              185,
+              147,
+              143,
+              145
+            ],
+            "grade-senior": [
+              32,
+              302,
+              143,
+              145
+            ],
+            "grade-college": [
+              185,
+              302,
+              143,
+              145
+            ],
+            "grade-classic": [
+              32,
+              458,
+              296,
+              52
+            ],
+            "grade-cancel": [
+              287,
+              81,
+              44,
+              44
+            ]
+          }
+        },
+        "paused": {
+          "errors": [],
+          "rects": {
+            "btn-resume": [
+              43,
+              405,
+              274,
+              52
+            ],
+            "btn-restart-pause": [
+              43,
+              476,
+              274,
+              43
+            ],
+            "btn-back-menu": [
+              43,
+              529,
+              274,
+              43
+            ]
+          }
+        },
+        "count": {
+          "errors": [],
+          "rects": {
+            "resume-count": [
+              132,
+              234,
+              96,
+              96
+            ],
+            "btn-pause": [
+              315,
+              14,
+              38,
+              38
+            ],
+            "btn-restart-top": [
+              273,
+              14,
+              38,
+              38
+            ],
+            "answer-left": [
+              16,
+              125,
+              52,
+              44
+            ],
+            "answer-right": [
+              291,
+              125,
+              52,
+              44
+            ],
+            "btn-lane-left": [
+              11,
+              583,
+              67,
+              44
+            ],
+            "btn-lane-right": [
+              282,
+              583,
+              67,
+              44
+            ],
+            "resume-lane": [
+              148,
+              597,
+              64,
+              16
+            ]
+          }
+        }
+      }
+    },
+    {
+      "key": "375x667",
+      "top": 0,
+      "bottom": 0,
+      "touch": true,
+      "checks": {
+        "home": {
+          "errors": [],
+          "rects": {
+            "mode-math": [
+              135,
+              480,
+              105,
+              33
+            ],
+            "btn-start": [
+              31,
+              535,
+              210,
+              52
+            ],
+            "btn-grade-switch": [
+              253,
+              535,
+              91,
+              52
+            ]
+          }
+        },
+        "settings": {
+          "errors": [],
+          "rects": {
+            "settings-grade": [
+              40,
+              88,
+              295,
+              55
+            ],
+            "btn-close": [
+              318,
+              29,
+              42,
+              42
+            ]
+          }
+        },
+        "picker": {
+          "errors": [],
+          "rects": {
+            "grade-primary": [
+              33,
+              160,
+              150,
+              146
+            ],
+            "grade-junior": [
+              193,
+              160,
+              150,
+              146
+            ],
+            "grade-senior": [
+              33,
+              316,
+              150,
+              146
+            ],
+            "grade-college": [
+              193,
+              316,
+              150,
+              146
+            ],
+            "grade-classic": [
+              33,
+              472,
+              310,
+              52
+            ],
+            "grade-cancel": [
+              302,
+              94,
+              44,
+              44
+            ]
+          }
+        },
+        "paused": {
+          "errors": [],
+          "rects": {
+            "btn-resume": [
+              44,
+              421,
+              287,
+              52
+            ],
+            "btn-restart-pause": [
+              44,
+              493,
+              287,
+              43
+            ],
+            "btn-back-menu": [
+              44,
+              545,
+              287,
+              43
+            ]
+          }
+        },
+        "count": {
+          "errors": [],
+          "rects": {
+            "resume-count": [
+              137,
+              243,
+              100,
+              100
+            ],
+            "btn-pause": [
+              328,
+              15,
+              39,
+              39
+            ],
+            "btn-restart-top": [
+              284,
+              15,
+              39,
+              39
+            ],
+            "answer-left": [
+              17,
+              129,
+              52,
+              44
+            ],
+            "answer-right": [
+              306,
+              129,
+              52,
+              44
+            ],
+            "btn-lane-left": [
+              11,
+              610,
+              67,
+              44
+            ],
+            "btn-lane-right": [
+              297,
+              610,
+              67,
+              44
+            ],
+            "resume-lane": [
+              156,
+              624,
+              64,
+              16
+            ]
+          }
+        }
+      }
+    },
+    {
+      "key": "412x915",
+      "top": 49,
+      "bottom": 34,
+      "touch": true,
+      "checks": {
+        "home": {
+          "errors": [],
+          "rects": {
+            "mode-math": [
+              150,
+              600,
+              113,
+              51
+            ],
+            "btn-start": [
+              38,
+              682,
+              225,
+              79
+            ],
+            "btn-grade-switch": [
+              276,
+              682,
+              97,
+              79
+            ]
+          }
+        },
+        "settings": {
+          "errors": [],
+          "rects": {
+            "settings-grade": [
+              49,
+              172,
+              314,
+              57
+            ],
+            "btn-close": [
+              353,
+              97,
+              42,
+              42
+            ]
+          }
+        },
+        "picker": {
+          "errors": [],
+          "rects": {
+            "grade-primary": [
+              33,
+              283,
+              168,
+              147
+            ],
+            "grade-junior": [
+              211,
+              283,
+              168,
+              147
+            ],
+            "grade-senior": [
+              33,
+              440,
+              168,
+              147
+            ],
+            "grade-college": [
+              211,
+              440,
+              168,
+              147
+            ],
+            "grade-classic": [
+              33,
+              597,
+              346,
+              52
+            ],
+            "grade-cancel": [
+              338,
+              217,
+              44,
+              44
+            ]
+          }
+        },
+        "paused": {
+          "errors": [],
+          "rects": {
+            "btn-resume": [
+              53,
+              576,
+              306,
+              56
+            ],
+            "btn-restart-pause": [
+              53,
+              654,
+              306,
+              46
+            ],
+            "btn-back-menu": [
+              53,
+              712,
+              306,
+              46
+            ]
+          }
+        },
+        "count": {
+          "errors": [],
+          "rects": {
+            "resume-count": [
+              150,
+              347,
+              111,
+              111
+            ],
+            "btn-pause": [
+              361,
+              68,
+              43,
+              43
+            ],
+            "btn-restart-top": [
+              312,
+              68,
+              43,
+              43
+            ],
+            "answer-left": [
+              18,
+              198,
+              64,
+              44
+            ],
+            "answer-right": [
+              329,
+              198,
+              64,
+              44
+            ],
+            "btn-lane-left": [
+              12,
+              819,
+              73,
+              44
+            ],
+            "btn-lane-right": [
+              326,
+              819,
+              73,
+              44
+            ],
+            "resume-lane": [
+              165,
+              831,
+              82,
+              20
+            ]
+          }
+        }
+      }
+    },
+    {
+      "key": "430x932",
+      "top": 59,
+      "bottom": 34,
+      "touch": true,
+      "checks": {
+        "home": {
+          "errors": [],
+          "rects": {
+            "mode-math": [
+              156,
+              613,
+              118,
+              52
+            ],
+            "btn-start": [
+              40,
+              696,
+              235,
+              80
+            ],
+            "btn-grade-switch": [
+              289,
+              696,
+              102,
+              80
+            ]
+          }
+        },
+        "settings": {
+          "errors": [],
+          "rects": {
+            "settings-grade": [
+              50,
+              181,
+              330,
+              57
+            ],
+            "btn-close": [
+              370,
+              105,
+              42,
+              42
+            ]
+          }
+        },
+        "picker": {
+          "errors": [],
+          "rects": {
+            "grade-primary": [
+              34,
+              292,
+              176,
+              147
+            ],
+            "grade-junior": [
+              220,
+              292,
+              176,
+              147
+            ],
+            "grade-senior": [
+              34,
+              448,
+              176,
+              147
+            ],
+            "grade-college": [
+              220,
+              448,
+              176,
+              147
+            ],
+            "grade-classic": [
+              34,
+              605,
+              363,
+              52
+            ],
+            "grade-cancel": [
+              355,
+              226,
+              44,
+              44
+            ]
+          }
+        },
+        "paused": {
+          "errors": [],
+          "rects": {
+            "btn-resume": [
+              60,
+              594,
+              310,
+              56
+            ],
+            "btn-restart-pause": [
+              60,
+              671,
+              310,
+              46
+            ],
+            "btn-back-menu": [
+              60,
+              729,
+              310,
+              46
+            ]
+          }
+        },
+        "count": {
+          "errors": [],
+          "rects": {
+            "resume-count": [
+              157,
+              352,
+              116,
+              116
+            ],
+            "btn-pause": [
+              376,
+              79,
+              45,
+              45
+            ],
+            "btn-restart-top": [
+              326,
+              79,
+              45,
+              45
+            ],
+            "answer-left": [
+              19,
+              215,
+              67,
+              44
+            ],
+            "answer-right": [
+              344,
+              215,
+              67,
+              44
+            ],
+            "btn-lane-left": [
+              13,
+              835,
+              77,
+              44
+            ],
+            "btn-lane-right": [
+              341,
+              835,
+              77,
+              44
+            ],
+            "resume-lane": [
+              173,
+              847,
+              84,
+              21
+            ]
+          }
+        }
+      }
+    },
+    {
+      "key": "768x1024",
+      "top": 0,
+      "bottom": 0,
+      "touch": true,
+      "checks": {
+        "home": {
+          "errors": [],
+          "rects": {
+            "mode-math": [
+              312,
+              725,
+              144,
+              57
+            ],
+            "btn-start": [
+              171,
+              816,
+              286,
+              88
+            ],
+            "btn-grade-switch": [
+              474,
+              816,
+              124,
+              88
+            ]
+          }
+        },
+        "settings": {
+          "errors": [],
+          "rects": {
+            "settings-grade": [
+              188,
+              238,
+              392,
+              57
+            ],
+            "btn-close": [
+              570,
+              162,
+              42,
+              42
+            ]
+          }
+        },
+        "picker": {
+          "errors": [],
+          "rects": {
+            "grade-primary": [
+              147,
+              330,
+              230,
+              166
+            ],
+            "grade-junior": [
+              391,
+              330,
+              230,
+              166
+            ],
+            "grade-senior": [
+              147,
+              510,
+              230,
+              166
+            ],
+            "grade-college": [
+              391,
+              510,
+              230,
+              166
+            ],
+            "grade-classic": [
+              147,
+              690,
+              474,
+              58
+            ],
+            "grade-cancel": [
+              584,
+              241,
+              44,
+              44
+            ]
+          }
+        },
+        "paused": {
+          "errors": [],
+          "rects": {
+            "btn-resume": [
+              229,
+              627,
+              310,
+              56
+            ],
+            "btn-restart-pause": [
+              229,
+              705,
+              310,
+              46
+            ],
+            "btn-back-menu": [
+              229,
+              763,
+              310,
+              46
+            ]
+          }
+        },
+        "count": {
+          "errors": [],
+          "rects": {
+            "resume-count": [
+              314,
+              381,
+              140,
+              140
+            ],
+            "btn-pause": [
+              696,
+              24,
+              57,
+              57
+            ],
+            "btn-restart-top": [
+              631,
+              24,
+              57,
+              57
+            ],
+            "answer-left": [
+              159,
+              190,
+              75,
+              50
+            ],
+            "answer-right": [
+              534,
+              190,
+              75,
+              50
+            ],
+            "btn-lane-left": [
+              23,
+              943,
+              115,
+              61
+            ],
+            "btn-lane-right": [
+              630,
+              943,
+              115,
+              61
+            ],
+            "resume-lane": [
+              339,
+              962,
+              90,
+              23
+            ]
+          }
+        }
+      }
+    },
+    {
+      "key": "820x820",
+      "top": 0,
+      "bottom": 0,
+      "touch": true,
+      "checks": {
+        "home": {
+          "errors": [],
+          "rects": {
+            "mode-math": [
+              155,
+              395,
+              124,
+              51
+            ],
+            "btn-start": [
+              32,
+              477,
+              248,
+              85
+            ],
+            "btn-grade-switch": [
+              295,
+              477,
+              107,
+              85
+            ]
+          }
+        },
+        "settings": {
+          "errors": [],
+          "rects": {
+            "settings-grade": [
+              214,
+              132,
+              392,
+              57
+            ],
+            "btn-close": [
+              596,
+              64,
+              42,
+              42
+            ]
+          }
+        },
+        "picker": {
+          "errors": [],
+          "rects": {
+            "grade-primary": [
+              173,
+              228,
+              230,
+              166
+            ],
+            "grade-junior": [
+              417,
+              228,
+              230,
+              166
+            ],
+            "grade-senior": [
+              173,
+              408,
+              230,
+              166
+            ],
+            "grade-college": [
+              417,
+              408,
+              230,
+              166
+            ],
+            "grade-classic": [
+              173,
+              588,
+              474,
+              58
+            ],
+            "grade-cancel": [
+              610,
+              139,
+              44,
+              44
+            ]
+          }
+        },
+        "paused": {
+          "errors": [],
+          "rects": {
+            "btn-resume": [
+              255,
+              519,
+              310,
+              56
+            ],
+            "btn-restart-pause": [
+              255,
+              597,
+              310,
+              46
+            ],
+            "btn-back-menu": [
+              255,
+              655,
+              310,
+              46
+            ]
+          }
+        },
+        "count": {
+          "errors": [],
+          "rects": {
+            "resume-count": [
+              349,
+              299,
+              123,
+              123
+            ],
+            "btn-pause": [
+              713,
+              19,
+              50,
+              50
+            ],
+            "btn-restart-top": [
+              657,
+              19,
+              50,
+              50
+            ],
+            "answer-left": [
+              184,
+              165,
+              67,
+              44
+            ],
+            "answer-right": [
+              569,
+              165,
+              67,
+              44
+            ],
+            "btn-lane-left": [
+              111,
+              755,
+              92,
+              49
+            ],
+            "btn-lane-right": [
+              617,
+              755,
+              92,
+              49
+            ],
+            "resume-lane": [
+              373,
+              770,
+              74,
+              19
+            ]
+          }
+        }
+      }
+    },
+    {
+      "key": "640x360",
+      "top": 0,
+      "bottom": 0,
+      "touch": true,
+      "checks": {
+        "home": {
+          "errors": [],
+          "rects": {
+            "mode-math": [
+              120,
+              186,
+              82,
+              28
+            ],
+            "btn-start": [
+              38,
+              231,
+              164,
+              43
+            ],
+            "btn-grade-switch": [
+              212,
+              231,
+              71,
+              44
+            ]
+          }
+        },
+        "settings": {
+          "errors": [],
+          "rects": {
+            "settings-grade": [
+              117,
+              82,
+              406,
+              54
+            ],
+            "btn-close": [
+              506,
+              23,
+              42,
+              42
+            ]
+          }
+        },
+        "picker": {
+          "errors": [],
+          "rects": {
+            "grade-primary": [
+              32,
+              104,
+              136,
+              124
+            ],
+            "grade-junior": [
+              179,
+              104,
+              136,
+              124
+            ],
+            "grade-senior": [
+              325,
+              104,
+              136,
+              124
+            ],
+            "grade-college": [
+              471,
+              104,
+              136,
+              124
+            ],
+            "grade-classic": [
+              32,
+              238,
+              575,
+              44
+            ],
+            "grade-cancel": [
+              568,
+              48,
+              44,
+              44
+            ]
+          }
+        },
+        "paused": {
+          "errors": [],
+          "rects": {
+            "btn-resume": [
+              142,
+              242,
+              156,
+              44
+            ],
+            "btn-restart-pause": [
+              305,
+              242,
+              125,
+              44
+            ],
+            "btn-back-menu": [
+              438,
+              242,
+              125,
+              44
+            ]
+          }
+        },
+        "count": {
+          "errors": [],
+          "rects": {
+            "resume-count": [
+              291,
+              144,
+              58,
+              58
+            ],
+            "btn-pause": [
+              301,
+              7,
+              30,
+              30
+            ],
+            "btn-restart-top": [
+              267,
+              7,
+              30,
+              30
+            ],
+            "answer-left": [
+              111,
+              59,
+              52,
+              44
+            ],
+            "answer-right": [
+              477,
+              59,
+              52,
+              44
+            ],
+            "btn-lane-left": [
+              22,
+              306,
+              70,
+              44
+            ],
+            "btn-lane-right": [
+              548,
+              306,
+              70,
+              44
+            ],
+            "resume-lane": [
+              288,
+              320,
+              64,
+              16
+            ]
+          }
+        }
+      }
+    },
+    {
+      "key": "667x375",
+      "top": 0,
+      "bottom": 0,
+      "touch": true,
+      "checks": {
+        "home": {
+          "errors": [],
+          "rects": {
+            "mode-math": [
+              125,
+              195,
+              86,
+              28
+            ],
+            "btn-start": [
+              40,
+              241,
+              171,
+              45
+            ],
+            "btn-grade-switch": [
+              221,
+              241,
+              74,
+              45
+            ]
+          }
+        },
+        "settings": {
+          "errors": [],
+          "rects": {
+            "settings-grade": [
+              130,
+              82,
+              406,
+              54
+            ],
+            "btn-close": [
+              520,
+              24,
+              42,
+              42
+            ]
+          }
+        },
+        "picker": {
+          "errors": [],
+          "rects": {
+            "grade-primary": [
+              33,
+              111,
+              143,
+              124
+            ],
+            "grade-junior": [
+              186,
+              111,
+              143,
+              124
+            ],
+            "grade-senior": [
+              339,
+              111,
+              143,
+              124
+            ],
+            "grade-college": [
+              491,
+              111,
+              143,
+              124
+            ],
+            "grade-classic": [
+              33,
+              245,
+              602,
+              44
+            ],
+            "grade-cancel": [
+              594,
+              55,
+              44,
+              44
+            ]
+          }
+        },
+        "paused": {
+          "errors": [],
+          "rects": {
+            "btn-resume": [
+              163,
+              249,
+              157,
+              44
+            ],
+            "btn-restart-pause": [
+              328,
+              249,
+              126,
+              44
+            ],
+            "btn-back-menu": [
+              461,
+              249,
+              126,
+              44
+            ]
+          }
+        },
+        "count": {
+          "errors": [],
+          "rects": {
+            "resume-count": [
+              304,
+              150,
+              60,
+              60
+            ],
+            "btn-pause": [
+              316,
+              7,
+              30,
+              30
+            ],
+            "btn-restart-top": [
+              281,
+              7,
+              30,
+              30
+            ],
+            "answer-left": [
+              125,
+              59,
+              52,
+              44
+            ],
+            "answer-right": [
+              491,
+              59,
+              52,
+              44
+            ],
+            "btn-lane-left": [
+              23,
+              321,
+              70,
+              44
+            ],
+            "btn-lane-right": [
+              574,
+              321,
+              70,
+              44
+            ],
+            "resume-lane": [
+              302,
+              335,
+              64,
+              16
+            ]
+          }
+        }
+      }
+    },
+    {
+      "key": "896x414",
+      "top": 0,
+      "bottom": 0,
+      "touch": true,
+      "checks": {
+        "home": {
+          "errors": [],
+          "rects": {
+            "mode-math": [
+              178,
+              220,
+              95,
+              29
+            ],
+            "btn-start": [
+              84,
+              268,
+              188,
+              50
+            ],
+            "btn-grade-switch": [
+              284,
+              268,
+              82,
+              50
+            ]
+          }
+        },
+        "settings": {
+          "errors": [],
+          "rects": {
+            "settings-grade": [
+              245,
+              83,
+              406,
+              54
+            ],
+            "btn-close": [
+              634,
+              24,
+              42,
+              42
+            ]
+          }
+        },
+        "picker": {
+          "errors": [],
+          "rects": {
+            "grade-primary": [
+              124,
+              130,
+              155,
+              125
+            ],
+            "grade-junior": [
+              289,
+              130,
+              155,
+              125
+            ],
+            "grade-senior": [
+              453,
+              130,
+              155,
+              125
+            ],
+            "grade-college": [
+              618,
+              130,
+              155,
+              125
+            ],
+            "grade-classic": [
+              124,
+              265,
+              648,
+              44
+            ],
+            "grade-cancel": [
+              732,
+              74,
+              44,
+              44
+            ]
+          }
+        },
+        "paused": {
+          "errors": [],
+          "rects": {
+            "btn-resume": [
+              371,
+              269,
+              157,
+              44
+            ],
+            "btn-restart-pause": [
+              536,
+              269,
+              126,
+              44
+            ],
+            "btn-back-menu": [
+              670,
+              269,
+              126,
+              44
+            ]
+          }
+        },
+        "count": {
+          "errors": [],
+          "rects": {
+            "resume-count": [
+              415,
+              166,
+              66,
+              66
+            ],
+            "btn-pause": [
+              435,
+              7,
+              30,
+              30
+            ],
+            "btn-restart-top": [
+              401,
+              7,
+              30,
+              30
+            ],
+            "answer-left": [
+              239,
+              59,
+              52,
+              44
+            ],
+            "answer-right": [
+              605,
+              59,
+              52,
+              44
+            ],
+            "btn-lane-left": [
+              31,
+              360,
+              70,
+              44
+            ],
+            "btn-lane-right": [
+              795,
+              360,
+              70,
+              44
+            ],
+            "resume-lane": [
+              416,
+              374,
+              64,
+              16
+            ]
+          }
+        }
+      }
+    },
+    {
+      "key": "960x540",
+      "top": 0,
+      "bottom": 0,
+      "touch": true,
+      "checks": {
+        "home": {
+          "errors": [],
+          "rects": {
+            "mode-math": [
+              179,
+              288,
+              124,
+              38
+            ],
+            "btn-start": [
+              58,
+              349,
+              246,
+              65
+            ],
+            "btn-grade-switch": [
+              318,
+              349,
+              106,
+              65
+            ]
+          }
+        },
+        "settings": {
+          "errors": [],
+          "rects": {
+            "settings-grade": [
+              277,
+              86,
+              406,
+              54
+            ],
+            "btn-close": [
+              666,
+              27,
+              42,
+              42
+            ]
+          }
+        },
+        "picker": {
+          "errors": [],
+          "rects": {
+            "grade-primary": [
+              233,
+              105,
+              242,
+              147
+            ],
+            "grade-junior": [
+              485,
+              105,
+              242,
+              147
+            ],
+            "grade-senior": [
+              233,
+              262,
+              242,
+              147
+            ],
+            "grade-college": [
+              485,
+              262,
+              242,
+              147
+            ],
+            "grade-classic": [
+              233,
+              419,
+              494,
+              52
+            ],
+            "grade-cancel": [
+              686,
+              39,
+              44,
+              44
+            ]
+          }
+        },
+        "paused": {
+          "errors": [],
+          "rects": {
+            "btn-resume": [
+              325,
+              342,
+              310,
+              39
+            ],
+            "btn-restart-pause": [
+              325,
+              401,
+              310,
+              40
+            ],
+            "btn-back-menu": [
+              325,
+              451,
+              310,
+              40
+            ]
+          }
+        },
+        "count": {
+          "errors": [],
+          "rects": {
+            "resume-count": [
+              437,
+              216,
+              86,
+              86
+            ],
+            "btn-pause": [
+              763,
+              7,
+              30,
+              30
+            ],
+            "btn-restart-top": [
+              729,
+              7,
+              30,
+              30
+            ],
+            "answer-left": [
+              295,
+              89,
+              52,
+              44
+            ],
+            "answer-right": [
+              613,
+              89,
+              52,
+              44
+            ],
+            "btn-lane-left": [
+              34,
+              486,
+              70,
+              44
+            ],
+            "btn-lane-right": [
+              856,
+              486,
+              70,
+              44
+            ],
+            "resume-lane": [
+              448,
+              500,
+              64,
+              16
+            ]
+          }
+        }
+      }
+    },
+    {
+      "key": "1024x768",
+      "top": 0,
+      "bottom": 0,
+      "touch": false,
+      "checks": {
+        "home": {
+          "errors": [],
+          "rects": {
+            "mode-math": [
+              199,
+              376,
+              117,
+              48
+            ],
+            "btn-start": [
+              82,
+              453,
+              235,
+              80
+            ],
+            "btn-grade-switch": [
+              331,
+              453,
+              102,
+              80
+            ]
+          }
+        },
+        "settings": {
+          "errors": [],
+          "rects": {
+            "settings-grade": [
+              316,
+              104,
+              392,
+              57
+            ],
+            "btn-close": [
+              698,
+              39,
+              42,
+              42
+            ]
+          }
+        },
+        "picker": {
+          "errors": [],
+          "rects": {
+            "grade-primary": [
+              275,
+              202,
+              230,
+              166
+            ],
+            "grade-junior": [
+              519,
+              202,
+              230,
+              166
+            ],
+            "grade-senior": [
+              275,
+              382,
+              230,
+              166
+            ],
+            "grade-college": [
+              519,
+              382,
+              230,
+              166
+            ],
+            "grade-classic": [
+              275,
+              562,
+              474,
+              58
+            ],
+            "grade-cancel": [
+              712,
+              113,
+              44,
+              44
+            ]
+          }
+        },
+        "paused": {
+          "errors": [],
+          "rects": {
+            "btn-resume": [
+              357,
+              486,
+              310,
+              56
+            ],
+            "btn-restart-pause": [
+              357,
+              564,
+              310,
+              46
+            ],
+            "btn-back-menu": [
+              357,
+              622,
+              310,
+              46
+            ]
+          }
+        },
+        "count": {
+          "errors": [],
+          "rects": {
+            "resume-count": [
+              454,
+              280,
+              115,
+              115
+            ],
+            "btn-pause": [
+              796,
+              18,
+              46,
+              46
+            ],
+            "btn-restart-top": [
+              743,
+              18,
+              46,
+              46
+            ],
+            "answer-left": [
+              285,
+              154,
+              63,
+              44
+            ],
+            "answer-right": [
+              676,
+              154,
+              63,
+              44
+            ],
+            "btn-lane-left": [
+              232,
+              707,
+              86,
+              46
+            ],
+            "btn-lane-right": [
+              706,
+              707,
+              86,
+              46
+            ],
+            "resume-lane": [
+              477,
+              721,
+              69,
+              17
+            ]
+          }
+        }
+      }
+    },
+    {
+      "key": "1280x720",
+      "top": 0,
+      "bottom": 0,
+      "touch": false,
+      "checks": {
+        "home": {
+          "errors": [],
+          "rects": {
+            "mode-math": [
+              255,
+              374,
+              133,
+              45
+            ],
+            "btn-start": [
+              122,
+              447,
+              267,
+              75
+            ],
+            "btn-grade-switch": [
+              405,
+              447,
+              115,
+              75
+            ]
+          }
+        },
+        "settings": {
+          "errors": [],
+          "rects": {
+            "settings-grade": [
+              437,
+              92,
+              406,
+              55
+            ],
+            "btn-close": [
+              826,
+              31,
+              42,
+              42
+            ]
+          }
+        },
+        "picker": {
+          "errors": [],
+          "rects": {
+            "grade-primary": [
+              403,
+              178,
+              230,
+              166
+            ],
+            "grade-junior": [
+              647,
+              178,
+              230,
+              166
+            ],
+            "grade-senior": [
+              403,
+              358,
+              230,
+              166
+            ],
+            "grade-college": [
+              647,
+              358,
+              230,
+              166
+            ],
+            "grade-classic": [
+              403,
+              538,
+              474,
+              58
+            ],
+            "grade-cancel": [
+              840,
+              89,
+              44,
+              44
+            ]
+          }
+        },
+        "paused": {
+          "errors": [],
+          "rects": {
+            "btn-resume": [
+              485,
+              453,
+              310,
+              52
+            ],
+            "btn-restart-pause": [
+              485,
+              525,
+              310,
+              43
+            ],
+            "btn-back-menu": [
+              485,
+              578,
+              310,
+              43
+            ]
+          }
+        },
+        "count": {
+          "errors": [],
+          "rects": {
+            "resume-count": [
+              586,
+              263,
+              108,
+              108
+            ],
+            "btn-pause": [
+              906,
+              17,
+              44,
+              44
+            ],
+            "btn-restart-top": [
+              857,
+              17,
+              44,
+              44
+            ],
+            "answer-left": [
+              413,
+              143,
+              59,
+              44
+            ],
+            "answer-right": [
+              808,
+              143,
+              59,
+              44
+            ],
+            "btn-lane-left": [
+              377,
+              662,
+              81,
+              44
+            ],
+            "btn-lane-right": [
+              822,
+              662,
+              81,
+              44
+            ],
+            "resume-lane": [
+              608,
+              676,
+              65,
+              16
+            ]
+          }
+        }
+      }
+    },
+    {
+      "key": "1920x1080",
+      "top": 0,
+      "bottom": 0,
+      "touch": false,
+      "checks": {
+        "home": {
+          "errors": [],
+          "rects": {
+            "mode-math": [
+              403,
+              579,
+              158,
+              62
+            ],
+            "btn-start": [
+              247,
+              680,
+              315,
+              106
+            ],
+            "btn-grade-switch": [
+              581,
+              680,
+              136,
+              106
+            ]
+          }
+        },
+        "settings": {
+          "errors": [],
+          "rects": {
+            "settings-grade": [
+              764,
+              266,
+              392,
+              57
+            ],
+            "btn-close": [
+              1146,
+              190,
+              42,
+              42
+            ]
+          }
+        },
+        "picker": {
+          "errors": [],
+          "rects": {
+            "grade-primary": [
+              723,
+              358,
+              230,
+              166
+            ],
+            "grade-junior": [
+              967,
+              358,
+              230,
+              166
+            ],
+            "grade-senior": [
+              723,
+              538,
+              230,
+              166
+            ],
+            "grade-college": [
+              967,
+              538,
+              230,
+              166
+            ],
+            "grade-classic": [
+              723,
+              718,
+              474,
+              58
+            ],
+            "grade-cancel": [
+              1160,
+              269,
+              44,
+              44
+            ]
+          }
+        },
+        "paused": {
+          "errors": [],
+          "rects": {
+            "btn-resume": [
+              805,
+              655,
+              310,
+              56
+            ],
+            "btn-restart-pause": [
+              805,
+              733,
+              310,
+              46
+            ],
+            "btn-back-menu": [
+              805,
+              791,
+              310,
+              46
+            ]
+          }
+        },
+        "count": {
+          "errors": [],
+          "rects": {
+            "resume-count": [
+              890,
+              405,
+              140,
+              140
+            ],
+            "btn-pause": [
+              1296,
+              25,
+              57,
+              57
+            ],
+            "btn-restart-top": [
+              1231,
+              25,
+              57,
+              57
+            ],
+            "answer-left": [
+              735,
+              191,
+              75,
+              50
+            ],
+            "answer-right": [
+              1110,
+              191,
+              75,
+              50
+            ],
+            "btn-lane-left": [
+              570,
+              996,
+              117,
+              62
+            ],
+            "btn-lane-right": [
+              1233,
+              996,
+              117,
+              62
+            ],
+            "resume-lane": [
+              915,
+              1016,
+              90,
+              23
+            ]
+          }
+        }
+      }
+    },
+    {
+      "key": "2560x1440",
+      "top": 0,
+      "bottom": 0,
+      "touch": false,
+      "checks": {
+        "home": {
+          "errors": [],
+          "rects": {
+            "mode-math": [
+              564,
+              777,
+              158,
+              62
+            ],
+            "btn-start": [
+              408,
+              878,
+              315,
+              106
+            ],
+            "btn-grade-switch": [
+              741,
+              878,
+              136,
+              106
+            ]
+          }
+        },
+        "settings": {
+          "errors": [],
+          "rects": {
+            "settings-grade": [
+              1084,
+              446,
+              392,
+              57
+            ],
+            "btn-close": [
+              1466,
+              370,
+              42,
+              42
+            ]
+          }
+        },
+        "picker": {
+          "errors": [],
+          "rects": {
+            "grade-primary": [
+              1043,
+              538,
+              230,
+              166
+            ],
+            "grade-junior": [
+              1287,
+              538,
+              230,
+              166
+            ],
+            "grade-senior": [
+              1043,
+              718,
+              230,
+              166
+            ],
+            "grade-college": [
+              1287,
+              718,
+              230,
+              166
+            ],
+            "grade-classic": [
+              1043,
+              898,
+              474,
+              58
+            ],
+            "grade-cancel": [
+              1480,
+              449,
+              44,
+              44
+            ]
+          }
+        },
+        "paused": {
+          "errors": [],
+          "rects": {
+            "btn-resume": [
+              1125,
+              835,
+              310,
+              56
+            ],
+            "btn-restart-pause": [
+              1125,
+              913,
+              310,
+              46
+            ],
+            "btn-back-menu": [
+              1125,
+              971,
+              310,
+              46
+            ]
+          }
+        },
+        "count": {
+          "errors": [],
+          "rects": {
+            "resume-count": [
+              1210,
+              564,
+              140,
+              140
+            ],
+            "btn-pause": [
+              1616,
+              26,
+              57,
+              57
+            ],
+            "btn-restart-top": [
+              1551,
+              26,
+              57,
+              57
+            ],
+            "answer-left": [
+              1055,
+              192,
+              75,
+              50
+            ],
+            "answer-right": [
+              1430,
+              192,
+              75,
+              50
+            ],
+            "btn-lane-left": [
+              890,
+              1352,
+              117,
+              62
+            ],
+            "btn-lane-right": [
+              1553,
+              1352,
+              117,
+              62
+            ],
+            "resume-lane": [
+              1235,
+              1371,
+              90,
+              23
+            ]
+          }
+        }
+      }
+    }
+  ],
+  "pass": true,
+  "browser": "Chrome/159.0.8154.113",
+  "errors": [],
+  "browserErrors": []
+}

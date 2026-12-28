@@ -1,0 +1,42 @@
+{
+  "index.html": {
+    "bytes": 23114,
+    "contentType": "text/html; charset=utf-8",
+    "control": "no-cache, must-revalidate",
+    "etag": "\"7134e6fecf93f302fbf63e142d976fe1af5a07c73fc0677948b017400188b778\"",
+    "matching": 304,
+    "stale": 200
+  },
+  "src/main.js": {
+    "bytes": 28335,
+    "contentType": "text/javascript; charset=utf-8",
+    "control": "no-cache, must-revalidate",
+    "etag": "\"bd37b61faaf0c2743732a43477457cbdfbdc449dcc8a4e5d87bc666b0e4f6cb0\"",
+    "matching": 304,
+    "stale": 200
+  },
+  "css/style.css": {
+    "bytes": 50315,
+    "contentType": "text/css; charset=utf-8",
+    "control": "no-cache, must-revalidate",
+    "etag": "\"1fd9934c7de0309535e0982ada40a12bf0cbb42ab6c8133b566998027eda4d8f\"",
+    "matching": 304,
+    "stale": 200
+  },
+  "assets/team.webp": {
+    "bytes": 359244,
+    "contentType": "image/webp",
+    "control": "no-cache, must-revalidate",
+    "etag": "\"6de4167c63049cd75d878f5b1a9e8e1591546b62576f71ed1f139c5e35c6858c\"",
+    "matching": 304,
+    "stale": 200
+  },
+  "星途军团-V5.1.1.html": {
+    "bytes": 8140535,
+    "contentType": "text/html; charset=utf-8",
+    "control": "no-cache, must-revalidate",
+    "etag": "\"dab51972fd44017c29e00a36b1c6850f30a0992bffa45f3e49c5b13ecbdf003b\"",
+    "matching": 304,
+    "stale": 200
+  }
+}

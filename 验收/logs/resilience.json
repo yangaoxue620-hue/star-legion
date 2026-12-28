@@ -1,0 +1,236 @@
+{
+  "date": "2026-12-28T01:57:09.969Z",
+  "sha256": "dab51972fd44017c29e00a36b1c6850f30a0992bffa45f3e49c5b13ecbdf003b",
+  "pass": true,
+  "storage": {
+    "blocked": true,
+    "cryptoFallback": true,
+    "summary": {
+      "state": "defeat",
+      "mode": "math",
+      "seed": "STAR-2026",
+      "distance": 2608,
+      "elapsedTime": 168.9333333333599,
+      "finalArmy": 0,
+      "peakArmy": 23,
+      "heroHp": 0,
+      "heroMaxHp": 100,
+      "enemiesDefeated": 48,
+      "cratesBroken": 9,
+      "cratesMissed": 6,
+      "gatesPassed": 20,
+      "bestGateGain": 0,
+      "bestGateLabel": "—",
+      "bossesDefeated": 0,
+      "score": 2249,
+      "math": {
+        "grade": "junior",
+        "total": 20,
+        "answered": 20,
+        "correct": 0,
+        "bestStreak": 0,
+        "points": 0,
+        "armyGain": 0,
+        "stars": 0,
+        "mistakes": [
+          {
+            "number": 1,
+            "text": "−4 + 8",
+            "chosen": 6,
+            "answer": 4,
+            "hint": "等于 8 − 4"
+          },
+          {
+            "number": 2,
+            "text": "2 − (−5)",
+            "chosen": 5,
+            "answer": 7,
+            "hint": "减负数等于加它的相反数"
+          },
+          {
+            "number": 3,
+            "text": "|−5| − 4",
+            "chosen": 3,
+            "answer": 1,
+            "hint": "|−5| = 5"
+          },
+          {
+            "number": 4,
+            "text": "(−5) × 7",
+            "chosen": -33,
+            "answer": -35,
+            "hint": "异号得负，绝对值是 35"
+          },
+          {
+            "number": 5,
+            "text": "(−7)² − 8",
+            "chosen": 40,
+            "answer": 41,
+            "hint": "负数的平方为正，先算出 49"
+          },
+          {
+            "number": 6,
+            "text": "x − 8 = 3",
+            "chosen": 7,
+            "answer": 11,
+            "hint": "两边都加 8"
+          },
+          {
+            "number": 7,
+            "text": "4x = −24",
+            "chosen": -5,
+            "answer": -6,
+            "hint": "两边同除以 4"
+          },
+          {
+            "number": 8,
+            "text": "x/24 = 4/6",
+            "chosen": 18,
+            "answer": 16,
+            "hint": "分母扩大 4 倍，分子也扩大 4 倍"
+          },
+          {
+            "number": 9,
+            "text": "3x + 7 = 28",
+            "chosen": 5,
+            "answer": 7,
+            "hint": "先减 7，再除以 3，求出 x"
+          },
+          {
+            "number": 10,
+            "text": "2(x − 5) = 8",
+            "chosen": 11,
+            "answer": 9,
+            "hint": "先除以 2，再加 5，求出 x"
+          },
+          {
+            "number": 11,
+            "text": "√100",
+            "chosen": 7,
+            "answer": 10,
+            "hint": "取非负值，10² = 100"
+          },
+          {
+            "number": 12,
+            "text": "√9 + √49",
+            "chosen": 12,
+            "answer": 10,
+            "hint": "分别开方得 3 和 7"
+          },
+          {
+            "number": 13,
+            "text": "9² − 5²",
+            "chosen": 58,
+            "answer": 56,
+            "hint": "用平方差公式算 4 × 14"
+          },
+          {
+            "number": 14,
+            "text": "4x + 8 = 4(x + □)\n填空使等式恒成立",
+            "chosen": 4,
+            "answer": 2,
+            "hint": "把常数 8 除以公因数 4"
+          },
+          {
+            "number": 15,
+            "text": "x² − 81 恒等于\n(x − 9)(x + □)",
+            "chosen": 11,
+            "answer": 9,
+            "hint": "用平方差公式，两个因式的常数项互为相反数"
+          },
+          {
+            "number": 16,
+            "text": "y = 3x − 4\nx = −5，求 y",
+            "chosen": -24,
+            "answer": -19,
+            "hint": "先算 3 × (−5)，再减 4"
+          },
+          {
+            "number": 17,
+            "text": "xy = 98\nx = 7，求 y",
+            "chosen": 13,
+            "answer": 14,
+            "hint": "两边都除以 7"
+          },
+          {
+            "number": 18,
+            "text": "3x = 2x + 5",
+            "chosen": 3,
+            "answer": 5,
+            "hint": "两边减 2x，得 1x = 5"
+          },
+          {
+            "number": 19,
+            "text": "x + y = 20\nx − y = 2，求 x",
+            "chosen": 14,
+            "answer": 11,
+            "hint": "两式相加，得 2x = 22"
+          },
+          {
+            "number": 20,
+            "text": "2x + √64 = 20",
+            "chosen": 8,
+            "answer": 6,
+            "hint": "先减去根式的值 8，再除以 2"
+          }
+        ]
+      }
+    },
+    "note": "浏览器不允许本地存储，本次纪录只在当前页面保留。"
+  },
+  "malformedJSON": "recovered",
+  "visibility": {
+    "audio": {
+      "scene": "run",
+      "playing": "run",
+      "loading": null,
+      "enabled": true,
+      "muted": false,
+      "hidden": false,
+      "volume": 0.42,
+      "position": 0.021333333333333315,
+      "duration": 30.96772916666667,
+      "ctx": "running",
+      "error": null,
+      "loop": true,
+      "loopEnd": 30.96772916666667,
+      "rms": [
+        0.14834232558822633,
+        0.1526356929766124
+      ]
+    },
+    "stopped": {
+      "scene": null,
+      "playing": null,
+      "loading": null,
+      "enabled": true,
+      "muted": false,
+      "hidden": true,
+      "volume": 0.42,
+      "position": null,
+      "duration": null,
+      "ctx": "running",
+      "error": null
+    },
+    "resumed": {
+      "scene": "run",
+      "playing": "run",
+      "loading": null,
+      "enabled": true,
+      "muted": false,
+      "hidden": false,
+      "volume": 0.42,
+      "position": 0.6399999999999997,
+      "duration": 30.96772916666667,
+      "ctx": "running",
+      "error": null,
+      "loop": true,
+      "loopEnd": 30.96772916666667,
+      "rms": [
+        0.14834232558822633,
+        0.1526356929766124
+      ]
+    }
+  },
+  "errors": []
+}

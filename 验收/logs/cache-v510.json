@@ -1,0 +1,242 @@
+{
+  "start": "2026-12-28T01:57:42.065Z",
+  "sha256": "dab51972fd44017c29e00a36b1c6850f30a0992bffa45f3e49c5b13ecbdf003b",
+  "oldHash": "701f02f2d6606f5bf226345118cc1f28048d4d2e17afc80e16f5bef8e77d0cd4",
+  "entries": [
+    {
+      "kind": "modules-desktop",
+      "stamp": {
+        "old": "2026-12-28T01:55:42.652Z",
+        "copied": "2026-12-28T01:47:37.520Z",
+        "preflight": {
+          "version": {
+            "html": "5.1.0",
+            "css": "5.1.0",
+            "js": "5.1.0",
+            "matched": true
+          },
+          "http": [
+            "127.0.0.1 - - [28/Dec/2026 09:57:44] \"GET / HTTP/1.1\" 304 -\r"
+          ]
+        },
+        "fresh": "2026-12-28T01:57:45.033Z"
+      },
+      "bodyBytes": 23114,
+      "path": "/",
+      "old": "5.1.0",
+      "new": {
+        "html": "5.1.1",
+        "css": "5.1.1",
+        "js": "5.1.1",
+        "matched": true
+      },
+      "ignoreCache": false,
+      "oldKeys": [
+        "star_legion_runner_best_v1",
+        "star_legion_math_v5",
+        "star_legion_math_pace_v5",
+        "star_legion_preferences_v4"
+      ],
+      "requested": [
+        "/css/style.css?v=5.1.1",
+        "/assets/canyon.webp?v=5.1.1",
+        "/assets/city.webp?v=5.1.1",
+        "/assets/glacial.webp?v=5.1.1",
+        "/assets/orbit.webp?v=5.1.1",
+        "/assets/team.webp?v=5.1.1",
+        "/assets/wordmark.webp?v=5.1.1",
+        "/assets/runners.webp?v=5.1.1",
+        "/assets/invaders.webp?v=5.1.1",
+        "/assets/decks.webp?v=5.1.1",
+        "/assets/props.webp?v=5.1.1",
+        "/assets/islands.webp?v=5.1.1",
+        "/assets/cargo.webp?v=5.1.1",
+        "/assets/tokens.webp?v=5.1.1",
+        "/assets/reactions.webp?v=5.1.1",
+        "/src/main.js?v=5.1.1",
+        "/src/config.js?v=5.1.1",
+        "/src/resumeClock.js?v=5.1.1",
+        "/src/menuSeed.js?v=5.1.1",
+        "/src/courseBank.js?v=5.1.1",
+        "/src/rng.js?v=5.1.1",
+        "/src/simulation.js?v=5.1.1",
+        "/src/renderer.js?v=5.1.1",
+        "/src/audio.js?v=5.1.1",
+        "/src/music.js?v=5.1.1",
+        "/src/biomes.js?v=5.1.1",
+        "/src/version.js?v=5.1.1",
+        "/src/inputControls.js?v=5.1.1",
+        "/src/mathHud.js?v=5.1.1",
+        "/src/mathRun.js?v=5.1.1",
+        "/src/menus.js?v=5.1.1",
+        "/src/textures.js?v=5.1.1",
+        "/src/sprites.js?v=5.1.1",
+        "/src/gates.js?v=5.1.1",
+        "/src/effects.js?v=5.1.1",
+        "/src/mathGate.js?v=5.1.1",
+        "/src/entities.js?v=5.1.1",
+        "/src/levelGenerator.js?v=5.1.1",
+        "/src/mathQuestions.js?v=5.1.1",
+        "/src/paint.js?v=5.1.1",
+        "/assets/music-menu.mp3?v=5.1.1",
+        "/assets/music-run.mp3?v=5.1.1"
+      ],
+      "errors": []
+    },
+    {
+      "kind": "modules-mobile",
+      "stamp": {
+        "old": "2026-12-28T01:55:47.361Z",
+        "copied": "2026-12-28T01:47:37.520Z",
+        "preflight": {
+          "version": {
+            "html": "5.1.0",
+            "css": "5.1.0",
+            "js": "5.1.0",
+            "matched": true
+          },
+          "http": [
+            "127.0.0.1 - - [28/Dec/2026 09:57:50] \"GET /index.html HTTP/1.1\" 304 -\r"
+          ]
+        },
+        "fresh": "2026-12-28T01:57:51.234Z"
+      },
+      "bodyBytes": 23114,
+      "path": "/index.html",
+      "old": "5.1.0",
+      "new": {
+        "html": "5.1.1",
+        "css": "5.1.1",
+        "js": "5.1.1",
+        "matched": true
+      },
+      "ignoreCache": false,
+      "oldKeys": [
+        "star_legion_runner_best_v1",
+        "star_legion_math_v5",
+        "star_legion_math_pace_v5",
+        "star_legion_preferences_v4"
+      ],
+      "requested": [
+        "/css/style.css?v=5.1.1",
+        "/assets/canyon-p.webp?v=5.1.1",
+        "/assets/city-p.webp?v=5.1.1",
+        "/assets/glacial-p.webp?v=5.1.1",
+        "/assets/orbit.webp?v=5.1.1",
+        "/assets/team.webp?v=5.1.1",
+        "/assets/wordmark.webp?v=5.1.1",
+        "/assets/runners.webp?v=5.1.1",
+        "/assets/invaders.webp?v=5.1.1",
+        "/assets/decks.webp?v=5.1.1",
+        "/assets/props.webp?v=5.1.1",
+        "/assets/islands.webp?v=5.1.1",
+        "/assets/cargo.webp?v=5.1.1",
+        "/assets/tokens.webp?v=5.1.1",
+        "/assets/reactions.webp?v=5.1.1",
+        "/src/main.js?v=5.1.1",
+        "/src/config.js?v=5.1.1",
+        "/src/resumeClock.js?v=5.1.1",
+        "/src/menuSeed.js?v=5.1.1",
+        "/src/courseBank.js?v=5.1.1",
+        "/src/rng.js?v=5.1.1",
+        "/src/simulation.js?v=5.1.1",
+        "/src/renderer.js?v=5.1.1",
+        "/src/audio.js?v=5.1.1",
+        "/src/music.js?v=5.1.1",
+        "/src/biomes.js?v=5.1.1",
+        "/src/version.js?v=5.1.1",
+        "/src/inputControls.js?v=5.1.1",
+        "/src/mathHud.js?v=5.1.1",
+        "/src/mathRun.js?v=5.1.1",
+        "/src/menus.js?v=5.1.1",
+        "/src/textures.js?v=5.1.1",
+        "/src/sprites.js?v=5.1.1",
+        "/src/gates.js?v=5.1.1",
+        "/src/effects.js?v=5.1.1",
+        "/src/mathGate.js?v=5.1.1",
+        "/src/entities.js?v=5.1.1",
+        "/src/levelGenerator.js?v=5.1.1",
+        "/src/mathQuestions.js?v=5.1.1",
+        "/src/paint.js?v=5.1.1",
+        "/assets/music-menu.mp3?v=5.1.1",
+        "/assets/music-run.mp3?v=5.1.1"
+      ],
+      "errors": []
+    },
+    {
+      "kind": "single-desktop",
+      "stamp": {
+        "old": "2026-12-28T01:55:53.643Z",
+        "copied": "2026-12-28T01:51:03.577Z",
+        "preflight": {
+          "version": {
+            "html": "5.1.0",
+            "css": "5.1.0",
+            "js": "5.1.0",
+            "matched": true
+          },
+          "http": [
+            "127.0.0.1 - - [28/Dec/2026 09:57:55] \"GET / HTTP/1.1\" 304 -\r"
+          ]
+        },
+        "fresh": "2026-12-28T01:57:55.943Z"
+      },
+      "bodyBytes": 8140535,
+      "path": "/",
+      "old": "5.1.0",
+      "new": {
+        "html": "5.1.1",
+        "css": "5.1.1",
+        "js": "5.1.1",
+        "matched": true
+      },
+      "ignoreCache": false,
+      "oldKeys": [
+        "star_legion_runner_best_v1",
+        "star_legion_math_v5",
+        "star_legion_math_pace_v5",
+        "star_legion_preferences_v4"
+      ],
+      "requested": [],
+      "errors": []
+    },
+    {
+      "kind": "single-mobile",
+      "stamp": {
+        "old": "2026-12-28T01:55:58.370Z",
+        "copied": "2026-12-28T01:51:03.577Z",
+        "preflight": {
+          "version": {
+            "html": "5.1.0",
+            "css": "5.1.0",
+            "js": "5.1.0",
+            "matched": true
+          },
+          "http": [
+            "127.0.0.1 - - [28/Dec/2026 09:58:01] \"GET /index.html HTTP/1.1\" 304 -\r"
+          ]
+        },
+        "fresh": "2026-12-28T01:58:02.237Z"
+      },
+      "bodyBytes": 8140535,
+      "path": "/index.html",
+      "old": "5.1.0",
+      "new": {
+        "html": "5.1.1",
+        "css": "5.1.1",
+        "js": "5.1.1",
+        "matched": true
+      },
+      "ignoreCache": false,
+      "oldKeys": [
+        "star_legion_runner_best_v1",
+        "star_legion_math_v5",
+        "star_legion_math_pace_v5",
+        "star_legion_preferences_v4"
+      ],
+      "requested": [],
+      "errors": []
+    }
+  ],
+  "pass": true
+}

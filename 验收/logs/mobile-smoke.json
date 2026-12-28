@@ -1,0 +1,59 @@
+{
+  "date": "2026-12-28T01:51:43.999Z",
+  "sha256": "dab51972fd44017c29e00a36b1c6850f30a0992bffa45f3e49c5b13ecbdf003b",
+  "pass": true,
+  "browser": "Chrome/159.0.8154.113",
+  "setup": {
+    "lane": 1,
+    "actual": 0,
+    "distance": 103.5416666666671,
+    "step": 0.2916666666666667,
+    "gate": 103.65
+  },
+  "trace": [
+    {
+      "state": "countdown",
+      "n": "3",
+      "t": 5158.199999988079,
+      "frozen": true,
+      "hp": 100,
+      "distance": 103.5416666666671,
+      "time": 5.916666666666651,
+      "answers": 0,
+      "music": null
+    },
+    {
+      "state": "digit",
+      "n": "3",
+      "t": 5158.399999976158,
+      "frozen": true
+    },
+    {
+      "state": "digit",
+      "n": "2",
+      "t": 6157.5,
+      "frozen": true
+    },
+    {
+      "state": "digit",
+      "n": "1",
+      "t": 7160.899999976158,
+      "frozen": true
+    },
+    {
+      "state": "playing",
+      "n": "1",
+      "t": 8167.899999976158,
+      "frozen": false,
+      "hp": 100,
+      "distance": 103.5416666666671,
+      "time": 5.916666666666651,
+      "answers": 0,
+      "music": null
+    }
+  ],
+  "correct": 1,
+  "duration": 3009.5,
+  "keyboard": "P / Space / Escape / P / ArrowRight",
+  "errors": []
+}

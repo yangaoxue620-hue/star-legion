@@ -1,0 +1,783 @@
+{
+  "entry": "offline",
+  "started": "2026-12-28T01:54:03.839Z",
+  "browser": "Chrome/159.0.8154.113",
+  "sha256": "dab51972fd44017c29e00a36b1c6850f30a0992bffa45f3e49c5b13ecbdf003b",
+  "seeds": [
+    {
+      "why": "initial",
+      "seed": "STAR-8A8DM7"
+    },
+    {
+      "why": "ordinary reload 1",
+      "seed": "STAR-B55YZW"
+    },
+    {
+      "why": "ordinary reload 2",
+      "seed": "STAR-AQGF7R"
+    },
+    {
+      "why": "ordinary reload 3",
+      "seed": "STAR-ALCNET"
+    },
+    {
+      "why": "ordinary reload 4",
+      "seed": "STAR-2HESNN"
+    },
+    {
+      "why": "ordinary reload 5",
+      "seed": "STAR-KPHB57"
+    },
+    {
+      "why": "ordinary reload 6",
+      "seed": "STAR-GSNLPE"
+    },
+    {
+      "why": "ordinary reload 7",
+      "seed": "STAR-33AKDK"
+    },
+    {
+      "why": "ordinary reload 8",
+      "seed": "STAR-C336SW"
+    },
+    {
+      "why": "dice",
+      "seed": "STAR-BVTD8K"
+    },
+    {
+      "why": "after settings reload",
+      "seed": "STAR-M5CJY3"
+    },
+    {
+      "why": "pause to menu",
+      "seed": "STAR-M3TP3X"
+    },
+    {
+      "why": "blank to menu",
+      "seed": "STAR-R3FJ9V"
+    },
+    {
+      "why": "long seed to menu",
+      "seed": "STAR-Y8TMLN"
+    },
+    {
+      "why": "random replay primary",
+      "seed": "STAR-JK3GRP"
+    },
+    {
+      "why": "pause return primary",
+      "seed": "STAR-U6AZPL"
+    },
+    {
+      "why": "random replay junior",
+      "seed": "STAR-K4FQXD"
+    },
+    {
+      "why": "result to menu",
+      "seed": "STAR-A2EQPA"
+    },
+    {
+      "why": "random replay senior",
+      "seed": "STAR-DLRB4Q"
+    },
+    {
+      "why": "pause return senior",
+      "seed": "STAR-HMCUKJ"
+    },
+    {
+      "why": "random replay college",
+      "seed": "STAR-3DLWFD"
+    },
+    {
+      "why": "pause return college",
+      "seed": "STAR-TQ76FA"
+    },
+    {
+      "why": "random replay classic",
+      "seed": "STAR-6R2QU6"
+    },
+    {
+      "why": "pause return classic",
+      "seed": "STAR-KJPZUB"
+    },
+    {
+      "why": "result to menu",
+      "seed": "STAR-GR2NSA"
+    },
+    {
+      "why": "endless to menu",
+      "seed": "STAR-8YE3WP"
+    }
+  ],
+  "input": {
+    "lastSource": "pointer",
+    "lastLane": 1,
+    "counts": {
+      "keyboard": 0,
+      "wheel": 0,
+      "button": 3,
+      "pointer": 2
+    }
+  },
+  "audio": {
+    "menu": {
+      "scene": "menu",
+      "playing": "menu",
+      "loading": null,
+      "enabled": true,
+      "muted": false,
+      "hidden": false,
+      "volume": 0.39,
+      "position": 0.512,
+      "duration": 35.55554166666667,
+      "ctx": "running",
+      "error": null,
+      "loop": true,
+      "loopEnd": 35.55554166666667,
+      "rms": [
+        0.14280031109687327,
+        0.15204095309013774
+      ]
+    },
+    "run": {
+      "scene": "run",
+      "playing": "run",
+      "loading": null,
+      "enabled": true,
+      "muted": false,
+      "hidden": false,
+      "volume": 0.5,
+      "position": 0.9493333333333336,
+      "duration": 30.96772916666667,
+      "ctx": "running",
+      "error": null,
+      "loop": true,
+      "loopEnd": 30.96772916666667,
+      "rms": [
+        0.14834232558822633,
+        0.1526356929766124
+      ]
+    },
+    "boss": {
+      "scene": "boss",
+      "playing": "boss",
+      "loading": null,
+      "enabled": true,
+      "muted": false,
+      "hidden": false,
+      "volume": 0.5,
+      "position": 0.04266666666666641,
+      "duration": 40,
+      "ctx": "running",
+      "error": null,
+      "loop": true,
+      "loopEnd": 40,
+      "rms": [
+        0.1509088149405989,
+        0.15243397882681672
+      ]
+    }
+  },
+  "modes": {
+    "normal": {
+      "state": "victory",
+      "mode": "normal",
+      "seed": "STAR-2026",
+      "distance": 2372,
+      "elapsedTime": 139.33333333333636,
+      "finalArmy": 2668,
+      "peakArmy": 2668,
+      "heroHp": 100,
+      "heroMaxHp": 100,
+      "enemiesDefeated": 136,
+      "cratesBroken": 22,
+      "cratesMissed": 0,
+      "gatesPassed": 36,
+      "bestGateGain": 1295,
+      "bestGateLabel": "(+5)×2 (+1295)",
+      "bossesDefeated": 1,
+      "score": 4776
+    },
+    "endless": {
+      "state": "playing",
+      "mode": "endless",
+      "seed": "STAR-2026",
+      "distance": 2448,
+      "elapsedTime": 145.16666666667433,
+      "finalArmy": 4293,
+      "peakArmy": 4293,
+      "heroHp": 100,
+      "heroMaxHp": 100,
+      "enemiesDefeated": 132,
+      "cratesBroken": 22,
+      "cratesMissed": 1,
+      "gatesPassed": 34,
+      "bestGateGain": 2058,
+      "bestGateLabel": "×3 (+2058)",
+      "bossesDefeated": 2,
+      "score": 5754
+    }
+  },
+  "grades": {
+    "primary": {
+      "manual": "EDU-PRIMARY",
+      "summary": {
+        "state": "victory",
+        "mode": "math",
+        "seed": "EDU-PRIMARY",
+        "distance": 2469,
+        "elapsedTime": 151.5000000000127,
+        "finalArmy": 385,
+        "peakArmy": 385,
+        "heroHp": 100,
+        "heroMaxHp": 100,
+        "enemiesDefeated": 42,
+        "cratesBroken": 11,
+        "cratesMissed": 2,
+        "gatesPassed": 20,
+        "bestGateGain": 48,
+        "bestGateLabel": "第 17 题 (+48)",
+        "bossesDefeated": 1,
+        "score": 4539,
+        "math": {
+          "grade": "primary",
+          "total": 20,
+          "answered": 20,
+          "correct": 16,
+          "bestStreak": 7,
+          "points": 1400,
+          "armyGain": 360,
+          "stars": 2,
+          "mistakes": [
+            {
+              "number": 2,
+              "text": "28 − 12",
+              "chosen": 18,
+              "answer": 16,
+              "hint": "用 16 + 12 = 28 验算"
+            },
+            {
+              "number": 6,
+              "text": "6 + 2 × 5",
+              "chosen": 12,
+              "answer": 16,
+              "hint": "先乘得 10，再加 6"
+            },
+            {
+              "number": 11,
+              "text": "6、14 的平均数",
+              "chosen": 9,
+              "answer": 10,
+              "hint": "把和 20 除以 2"
+            },
+            {
+              "number": 19,
+              "text": "20 增加 30% 后",
+              "chosen": 22,
+              "answer": 26,
+              "hint": "增加了 6，再加回原数"
+            }
+          ]
+        }
+      },
+      "perfect": {
+        "state": "victory",
+        "mode": "math",
+        "seed": "EDU-PRIMARY",
+        "distance": 2437,
+        "elapsedTime": 147.45000000000948,
+        "finalArmy": 491,
+        "peakArmy": 491,
+        "heroHp": 100,
+        "heroMaxHp": 100,
+        "enemiesDefeated": 36,
+        "cratesBroken": 11,
+        "cratesMissed": 1,
+        "gatesPassed": 20,
+        "bestGateGain": 48,
+        "bestGateLabel": "第 18 题 (+48)",
+        "bossesDefeated": 1,
+        "score": 4853,
+        "math": {
+          "grade": "primary",
+          "total": 20,
+          "answered": 20,
+          "correct": 20,
+          "bestStreak": 20,
+          "points": 1820,
+          "armyGain": 468,
+          "stars": 3,
+          "mistakes": []
+        }
+      },
+      "current": {
+        "bestScore": 4853,
+        "correct": 20,
+        "wins": 2
+      },
+      "random": "STAR-JK3GRP"
+    },
+    "junior": {
+      "manual": "EDU-JUNIOR",
+      "summary": {
+        "state": "victory",
+        "mode": "math",
+        "seed": "EDU-JUNIOR",
+        "distance": 2512,
+        "elapsedTime": 156.93333333335036,
+        "finalArmy": 381,
+        "peakArmy": 381,
+        "heroHp": 100,
+        "heroMaxHp": 100,
+        "enemiesDefeated": 43,
+        "cratesBroken": 11,
+        "cratesMissed": 3,
+        "gatesPassed": 20,
+        "bestGateGain": 48,
+        "bestGateLabel": "第 17 题 (+48)",
+        "bossesDefeated": 1,
+        "score": 4576,
+        "math": {
+          "grade": "junior",
+          "total": 20,
+          "answered": 20,
+          "correct": 16,
+          "bestStreak": 7,
+          "points": 1400,
+          "armyGain": 360,
+          "stars": 2,
+          "mistakes": [
+            {
+              "number": 2,
+              "text": "2 − (−3)",
+              "chosen": 3,
+              "answer": 5,
+              "hint": "减负数等于加它的相反数"
+            },
+            {
+              "number": 6,
+              "text": "x − 5 = 1",
+              "chosen": 7,
+              "answer": 6,
+              "hint": "两边都加 5"
+            },
+            {
+              "number": 11,
+              "text": "√144",
+              "chosen": 9,
+              "answer": 12,
+              "hint": "取非负值，12² = 144"
+            },
+            {
+              "number": 19,
+              "text": "x + y = 19\nx − y = 5，求 x",
+              "chosen": 14,
+              "answer": 12,
+              "hint": "两式相加，得 2x = 24"
+            }
+          ]
+        }
+      },
+      "perfect": {
+        "state": "victory",
+        "mode": "math",
+        "seed": "EDU-JUNIOR",
+        "distance": 2470,
+        "elapsedTime": 151.5833333333461,
+        "finalArmy": 495,
+        "peakArmy": 495,
+        "heroHp": 100,
+        "heroMaxHp": 100,
+        "enemiesDefeated": 40,
+        "cratesBroken": 11,
+        "cratesMissed": 2,
+        "gatesPassed": 20,
+        "bestGateGain": 48,
+        "bestGateLabel": "第 18 题 (+48)",
+        "bossesDefeated": 1,
+        "score": 4930,
+        "math": {
+          "grade": "junior",
+          "total": 20,
+          "answered": 20,
+          "correct": 20,
+          "bestStreak": 20,
+          "points": 1820,
+          "armyGain": 468,
+          "stars": 3,
+          "mistakes": []
+        }
+      },
+      "current": {
+        "bestScore": 4930,
+        "correct": 20,
+        "wins": 2
+      },
+      "random": "STAR-K4FQXD"
+    },
+    "senior": {
+      "manual": "EDU-SENIOR",
+      "summary": {
+        "state": "victory",
+        "mode": "math",
+        "seed": "EDU-SENIOR",
+        "distance": 2481,
+        "elapsedTime": 152.96666666668054,
+        "finalArmy": 383,
+        "peakArmy": 383,
+        "heroHp": 100,
+        "heroMaxHp": 100,
+        "enemiesDefeated": 32,
+        "cratesBroken": 11,
+        "cratesMissed": 1,
+        "gatesPassed": 20,
+        "bestGateGain": 48,
+        "bestGateLabel": "第 17 题 (+48)",
+        "bossesDefeated": 1,
+        "score": 4395,
+        "math": {
+          "grade": "senior",
+          "total": 20,
+          "answered": 20,
+          "correct": 16,
+          "bestStreak": 7,
+          "points": 1400,
+          "armyGain": 360,
+          "stars": 2,
+          "mistakes": [
+            {
+              "number": 2,
+              "text": "y = x² − 4x + 6\n对称轴 x = □",
+              "chosen": 4,
+              "answer": 2,
+              "hint": "按对称轴公式算 4 ÷ 2"
+            },
+            {
+              "number": 6,
+              "text": "3ˣ = 27",
+              "chosen": 2,
+              "answer": 3,
+              "hint": "3³ = 27"
+            },
+            {
+              "number": 11,
+              "text": "14 × sin 30°",
+              "chosen": 8,
+              "answer": 7,
+              "hint": "sin 30° = 1/2"
+            },
+            {
+              "number": 19,
+              "text": "首项 3，公差 3\n求前 4 项和",
+              "chosen": 35,
+              "answer": 30,
+              "hint": "末项 12，首末两项相加再乘 4/2"
+            }
+          ]
+        }
+      },
+      "perfect": {
+        "state": "victory",
+        "mode": "math",
+        "seed": "EDU-SENIOR",
+        "distance": 2450,
+        "elapsedTime": 149.08333333334411,
+        "finalArmy": 491,
+        "peakArmy": 491,
+        "heroHp": 100,
+        "heroMaxHp": 100,
+        "enemiesDefeated": 33,
+        "cratesBroken": 11,
+        "cratesMissed": 1,
+        "gatesPassed": 20,
+        "bestGateGain": 48,
+        "bestGateLabel": "第 18 题 (+48)",
+        "bossesDefeated": 1,
+        "score": 4815,
+        "math": {
+          "grade": "senior",
+          "total": 20,
+          "answered": 20,
+          "correct": 20,
+          "bestStreak": 20,
+          "points": 1820,
+          "armyGain": 468,
+          "stars": 3,
+          "mistakes": []
+        }
+      },
+      "current": {
+        "bestScore": 4815,
+        "correct": 20,
+        "wins": 2
+      },
+      "random": "STAR-DLRB4Q"
+    },
+    "college": {
+      "manual": "EDU-COLLEGE",
+      "summary": {
+        "state": "victory",
+        "mode": "math",
+        "seed": "EDU-COLLEGE",
+        "distance": 2494,
+        "elapsedTime": 154.68333333334857,
+        "finalArmy": 385,
+        "peakArmy": 385,
+        "heroHp": 100,
+        "heroMaxHp": 100,
+        "enemiesDefeated": 43,
+        "cratesBroken": 12,
+        "cratesMissed": 1,
+        "gatesPassed": 20,
+        "bestGateGain": 48,
+        "bestGateLabel": "第 17 题 (+48)",
+        "bossesDefeated": 1,
+        "score": 4592,
+        "math": {
+          "grade": "college",
+          "total": 20,
+          "answered": 20,
+          "correct": 16,
+          "bestStreak": 7,
+          "points": 1400,
+          "armyGain": 360,
+          "stars": 2,
+          "mistakes": [
+            {
+              "number": 2,
+              "text": "(3, 2) · (3, 2)",
+              "chosen": 8,
+              "answer": 13,
+              "hint": "对应分量相乘再相加，得 9 + 4"
+            },
+            {
+              "number": 6,
+              "text": "(3 + 9i)i 的虚部",
+              "chosen": 1,
+              "answer": 3,
+              "hint": "i² = −1，化简为 −9 + 3i"
+            },
+            {
+              "number": 11,
+              "text": "f(x) = 9x + 3\n求 f′(4)",
+              "chosen": 7,
+              "answer": 9,
+              "hint": "一次函数的导数等于斜率"
+            },
+            {
+              "number": 19,
+              "text": "X 仅取 4、14 两值\nP(X=4)=30%，求 E(X)",
+              "chosen": 6,
+              "answer": 11,
+              "hint": "用两值分别乘 30% 和 70% 后相加"
+            }
+          ]
+        }
+      },
+      "perfect": {
+        "state": "victory",
+        "mode": "math",
+        "seed": "EDU-COLLEGE",
+        "distance": 2465,
+        "elapsedTime": 151.05000000001235,
+        "finalArmy": 487,
+        "peakArmy": 487,
+        "heroHp": 100,
+        "heroMaxHp": 100,
+        "enemiesDefeated": 45,
+        "cratesBroken": 11,
+        "cratesMissed": 2,
+        "gatesPassed": 20,
+        "bestGateGain": 48,
+        "bestGateLabel": "第 18 题 (+48)",
+        "bossesDefeated": 1,
+        "score": 5002,
+        "math": {
+          "grade": "college",
+          "total": 20,
+          "answered": 20,
+          "correct": 20,
+          "bestStreak": 20,
+          "points": 1820,
+          "armyGain": 468,
+          "stars": 3,
+          "mistakes": []
+        }
+      },
+      "current": {
+        "bestScore": 5002,
+        "correct": 20,
+        "wins": 2
+      },
+      "random": "STAR-3DLWFD"
+    },
+    "classic": {
+      "manual": "EDU-CLASSIC",
+      "summary": {
+        "state": "victory",
+        "mode": "math",
+        "seed": "EDU-CLASSIC",
+        "distance": 2500,
+        "elapsedTime": 155.4000000000158,
+        "finalArmy": 407,
+        "peakArmy": 407,
+        "heroHp": 100,
+        "heroMaxHp": 100,
+        "enemiesDefeated": 42,
+        "cratesBroken": 12,
+        "cratesMissed": 1,
+        "gatesPassed": 20,
+        "bestGateGain": 48,
+        "bestGateLabel": "第 17 题 (+48)",
+        "bossesDefeated": 1,
+        "score": 4580,
+        "math": {
+          "total": 20,
+          "answered": 20,
+          "correct": 16,
+          "bestStreak": 7,
+          "points": 1400,
+          "armyGain": 360,
+          "stars": 2,
+          "mistakes": [
+            {
+              "number": 2,
+              "text": "20 − 3",
+              "chosen": 18,
+              "answer": 17,
+              "hint": "20 − 3 = 17"
+            },
+            {
+              "number": 6,
+              "text": "(2 + 3) × 3",
+              "chosen": 12,
+              "answer": 15,
+              "hint": "先算括号，2 + 3 = 5"
+            },
+            {
+              "number": 11,
+              "text": "x + 9 = 14",
+              "chosen": 4,
+              "answer": 5,
+              "hint": "两边都减 9"
+            },
+            {
+              "number": 19,
+              "text": "log₃(9) + 4",
+              "chosen": 5,
+              "answer": 6,
+              "hint": "3² = 9，指数为 2"
+            }
+          ]
+        }
+      },
+      "perfect": {
+        "state": "victory",
+        "mode": "math",
+        "seed": "EDU-CLASSIC",
+        "distance": 2462,
+        "elapsedTime": 150.63333333334535,
+        "finalArmy": 515,
+        "peakArmy": 515,
+        "heroHp": 100,
+        "heroMaxHp": 100,
+        "enemiesDefeated": 42,
+        "cratesBroken": 11,
+        "cratesMissed": 1,
+        "gatesPassed": 20,
+        "bestGateGain": 48,
+        "bestGateLabel": "第 18 题 (+48)",
+        "bossesDefeated": 1,
+        "score": 4956,
+        "math": {
+          "total": 20,
+          "answered": 20,
+          "correct": 20,
+          "bestStreak": 20,
+          "points": 1820,
+          "armyGain": 468,
+          "stars": 3,
+          "mistakes": []
+        }
+      },
+      "current": {
+        "bestScore": 8100,
+        "correct": 20,
+        "wins": 7
+      },
+      "random": "STAR-6R2QU6"
+    }
+  },
+  "pass": true,
+  "reloadUnique": 9,
+  "options": {
+    "sound": true,
+    "music": true,
+    "musicVolume": 50,
+    "shake": false,
+    "motion": true,
+    "quality": "lite"
+  },
+  "relaxedPrimaryRate": 0.45547430879498213,
+  "finalStorage": {
+    "star_legion_grade_v51": {
+      "grade": "classic"
+    },
+    "star_legion_math_v5": {
+      "bestScore": 8100,
+      "correct": 20,
+      "wins": 7
+    },
+    "star_legion_math_v51_junior": {
+      "bestScore": 4930,
+      "correct": 20,
+      "wins": 3
+    },
+    "star_legion_math_pace_v5": {
+      "relaxed": false
+    },
+    "star_legion_runner_best_v1": {
+      "bestScore": 9876,
+      "bestEndlessDist": 4050,
+      "peakArmy": 3333,
+      "wins": 9
+    },
+    "star_legion_math_v51_primary": {
+      "bestScore": 4853,
+      "correct": 20,
+      "wins": 2
+    },
+    "star_legion_preferences_v4": {
+      "sound": true,
+      "music": true,
+      "musicVolume": 50,
+      "shake": true,
+      "motion": false,
+      "quality": "auto"
+    },
+    "star_legion_math_v51_senior": {
+      "bestScore": 4815,
+      "correct": 20,
+      "wins": 2
+    },
+    "star_legion_math_v51_college": {
+      "bestScore": 5002,
+      "correct": 20,
+      "wins": 2
+    }
+  },
+  "network": [
+    "%E6%98%9F%E9%80%94%E5%86%9B%E5%9B%A2-V5.1.1.html",
+    "%E6%98%9F%E9%80%94%E5%86%9B%E5%9B%A2-V5.1.1.html",
+    "%E6%98%9F%E9%80%94%E5%86%9B%E5%9B%A2-V5.1.1.html",
+    "%E6%98%9F%E9%80%94%E5%86%9B%E5%9B%A2-V5.1.1.html",
+    "%E6%98%9F%E9%80%94%E5%86%9B%E5%9B%A2-V5.1.1.html",
+    "%E6%98%9F%E9%80%94%E5%86%9B%E5%9B%A2-V5.1.1.html",
+    "%E6%98%9F%E9%80%94%E5%86%9B%E5%9B%A2-V5.1.1.html",
+    "%E6%98%9F%E9%80%94%E5%86%9B%E5%9B%A2-V5.1.1.html",
+    "%E6%98%9F%E9%80%94%E5%86%9B%E5%9B%A2-V5.1.1.html",
+    "%E6%98%9F%E9%80%94%E5%86%9B%E5%9B%A2-V5.1.1.html",
+    "%E6%98%9F%E9%80%94%E5%86%9B%E5%9B%A2-V5.1.1.html"
+  ],
+  "browserErrors": []
+}

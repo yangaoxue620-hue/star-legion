@@ -1,0 +1,608 @@
+{
+  "sha256": "dab51972fd44017c29e00a36b1c6850f30a0992bffa45f3e49c5b13ecbdf003b",
+  "date": "2026-12-28T01:56:56.216Z",
+  "taps": [
+    {
+      "gap": 0,
+      "events": [
+        [
+          "pointerdown",
+          "game-canvas",
+          2945
+        ],
+        [
+          "touchstart",
+          "game-canvas",
+          2945
+        ],
+        [
+          "pointerup",
+          "stage-shell",
+          2999
+        ],
+        [
+          "touchend",
+          "game-canvas",
+          3000
+        ],
+        [
+          "pointerdown",
+          "btn-mute",
+          3022
+        ],
+        [
+          "touchstart",
+          "btn-mute",
+          3023
+        ],
+        [
+          "pointerup",
+          "btn-mute",
+          3045
+        ],
+        [
+          "touchend",
+          "btn-mute",
+          3045
+        ],
+        [
+          "click",
+          "btn-mute",
+          3045
+        ]
+      ],
+      "muted": true
+    },
+    {
+      "gap": 10,
+      "events": [
+        [
+          "pointerdown",
+          "game-canvas",
+          3273
+        ],
+        [
+          "touchstart",
+          "game-canvas",
+          3273
+        ],
+        [
+          "pointerup",
+          "stage-shell",
+          3328
+        ],
+        [
+          "touchend",
+          "game-canvas",
+          3328
+        ],
+        [
+          "pointerdown",
+          "btn-mute",
+          3366
+        ],
+        [
+          "touchstart",
+          "btn-mute",
+          3366
+        ],
+        [
+          "pointerup",
+          "btn-mute",
+          3388
+        ],
+        [
+          "touchend",
+          "btn-mute",
+          3388
+        ],
+        [
+          "click",
+          "btn-mute",
+          3388
+        ]
+      ],
+      "muted": false
+    },
+    {
+      "gap": 90,
+      "events": [
+        [
+          "pointerdown",
+          "game-canvas",
+          3613
+        ],
+        [
+          "touchstart",
+          "game-canvas",
+          3613
+        ],
+        [
+          "pointerup",
+          "stage-shell",
+          3666
+        ],
+        [
+          "touchend",
+          "game-canvas",
+          3666
+        ],
+        [
+          "pointerdown",
+          "btn-mute",
+          3791
+        ],
+        [
+          "touchstart",
+          "btn-mute",
+          3791
+        ],
+        [
+          "pointerup",
+          "btn-mute",
+          3815
+        ],
+        [
+          "touchend",
+          "btn-mute",
+          3815
+        ],
+        [
+          "click",
+          "btn-mute",
+          3815
+        ]
+      ],
+      "muted": true
+    },
+    {
+      "gap": 200,
+      "events": [
+        [
+          "pointerdown",
+          "game-canvas",
+          4036
+        ],
+        [
+          "touchstart",
+          "game-canvas",
+          4036
+        ],
+        [
+          "pointerup",
+          "stage-shell",
+          4089
+        ],
+        [
+          "touchend",
+          "game-canvas",
+          4089
+        ],
+        [
+          "pointerdown",
+          "btn-mute",
+          4324
+        ],
+        [
+          "touchstart",
+          "btn-mute",
+          4324
+        ],
+        [
+          "pointerup",
+          "btn-mute",
+          4347
+        ],
+        [
+          "touchend",
+          "btn-mute",
+          4347
+        ],
+        [
+          "click",
+          "btn-mute",
+          4347
+        ]
+      ],
+      "muted": false
+    },
+    {
+      "gap": 320,
+      "events": [
+        [
+          "pointerdown",
+          "game-canvas",
+          4574
+        ],
+        [
+          "touchstart",
+          "game-canvas",
+          4574
+        ],
+        [
+          "pointerup",
+          "stage-shell",
+          4629
+        ],
+        [
+          "touchend",
+          "game-canvas",
+          4629
+        ],
+        [
+          "pointerdown",
+          "btn-mute",
+          4973
+        ],
+        [
+          "touchstart",
+          "btn-mute",
+          4973
+        ],
+        [
+          "pointerup",
+          "btn-mute",
+          4996
+        ],
+        [
+          "touchend",
+          "btn-mute",
+          4996
+        ],
+        [
+          "click",
+          "btn-mute",
+          4996
+        ]
+      ],
+      "muted": true
+    },
+    {
+      "gap": 500,
+      "events": [
+        [
+          "pointerdown",
+          "game-canvas",
+          5211
+        ],
+        [
+          "touchstart",
+          "game-canvas",
+          5211
+        ],
+        [
+          "pointerup",
+          "stage-shell",
+          5264
+        ],
+        [
+          "touchend",
+          "game-canvas",
+          5264
+        ],
+        [
+          "pointerdown",
+          "btn-mute",
+          5791
+        ],
+        [
+          "touchstart",
+          "btn-mute",
+          5791
+        ],
+        [
+          "pointerup",
+          "btn-mute",
+          5814
+        ],
+        [
+          "touchend",
+          "btn-mute",
+          5814
+        ],
+        [
+          "click",
+          "btn-mute",
+          5814
+        ]
+      ],
+      "muted": false
+    },
+    {
+      "gap": 0,
+      "events": [
+        [
+          "pointerdown",
+          "game-canvas",
+          6043
+        ],
+        [
+          "touchstart",
+          "game-canvas",
+          6043
+        ],
+        [
+          "pointerup",
+          "stage-shell",
+          6095
+        ],
+        [
+          "touchend",
+          "game-canvas",
+          6095
+        ],
+        [
+          "pointerdown",
+          "btn-mute",
+          6119
+        ],
+        [
+          "touchstart",
+          "btn-mute",
+          6119
+        ],
+        [
+          "pointerup",
+          "btn-mute",
+          6142
+        ],
+        [
+          "touchend",
+          "btn-mute",
+          6142
+        ],
+        [
+          "click",
+          "btn-mute",
+          6142
+        ]
+      ],
+      "muted": true
+    },
+    {
+      "gap": 50,
+      "events": [
+        [
+          "pointerdown",
+          "game-canvas",
+          6369
+        ],
+        [
+          "touchstart",
+          "game-canvas",
+          6369
+        ],
+        [
+          "pointerup",
+          "stage-shell",
+          6424
+        ],
+        [
+          "touchend",
+          "game-canvas",
+          6424
+        ],
+        [
+          "pointerdown",
+          "btn-mute",
+          6507
+        ],
+        [
+          "touchstart",
+          "btn-mute",
+          6507
+        ],
+        [
+          "pointerup",
+          "btn-mute",
+          6530
+        ],
+        [
+          "touchend",
+          "btn-mute",
+          6530
+        ],
+        [
+          "click",
+          "btn-mute",
+          6530
+        ]
+      ],
+      "muted": false
+    }
+  ],
+  "drags": [
+    {
+      "id": "btn-mute",
+      "action": "out",
+      "events": [
+        [
+          "pointerdown",
+          "btn-mute",
+          6756
+        ],
+        [
+          "touchstart",
+          "btn-mute",
+          6756
+        ],
+        [
+          "touchend",
+          "btn-mute",
+          6811
+        ]
+      ]
+    },
+    {
+      "id": "btn-mute",
+      "action": "return",
+      "events": [
+        [
+          "pointerdown",
+          "btn-mute",
+          7023
+        ],
+        [
+          "touchstart",
+          "btn-mute",
+          7023
+        ],
+        [
+          "touchend",
+          "btn-mute",
+          7102
+        ]
+      ]
+    },
+    {
+      "id": "btn-mute",
+      "action": "cancel",
+      "events": [
+        [
+          "pointerdown",
+          "btn-mute",
+          7321
+        ],
+        [
+          "touchstart",
+          "btn-mute",
+          7321
+        ],
+        [
+          "touchcancel",
+          "btn-mute",
+          7345
+        ]
+      ]
+    },
+    {
+      "id": "btn-pause",
+      "action": "out",
+      "events": [
+        [
+          "pointerdown",
+          "btn-pause",
+          7567
+        ],
+        [
+          "touchstart",
+          "btn-pause",
+          7567
+        ],
+        [
+          "touchend",
+          "btn-pause",
+          7624
+        ]
+      ]
+    },
+    {
+      "id": "btn-pause",
+      "action": "return",
+      "events": [
+        [
+          "pointerdown",
+          "btn-pause",
+          7850
+        ],
+        [
+          "touchstart",
+          "btn-pause",
+          7850
+        ],
+        [
+          "touchend",
+          "btn-pause",
+          7929
+        ]
+      ]
+    },
+    {
+      "id": "btn-pause",
+      "action": "cancel",
+      "events": [
+        [
+          "pointerdown",
+          "btn-pause",
+          8146
+        ],
+        [
+          "touchstart",
+          "btn-pause",
+          8146
+        ],
+        [
+          "touchcancel",
+          "btn-pause",
+          8170
+        ]
+      ]
+    },
+    {
+      "id": "btn-restart-top",
+      "action": "out",
+      "events": [
+        [
+          "pointerdown",
+          "btn-restart-top",
+          8399
+        ],
+        [
+          "touchstart",
+          "btn-restart-top",
+          8399
+        ],
+        [
+          "touchend",
+          "btn-restart-top",
+          8457
+        ]
+      ]
+    },
+    {
+      "id": "btn-restart-top",
+      "action": "return",
+      "events": [
+        [
+          "pointerdown",
+          "btn-restart-top",
+          8675
+        ],
+        [
+          "touchstart",
+          "btn-restart-top",
+          8675
+        ],
+        [
+          "touchend",
+          "btn-restart-top",
+          8753
+        ]
+      ]
+    },
+    {
+      "id": "btn-restart-top",
+      "action": "cancel",
+      "events": [
+        [
+          "pointerdown",
+          "btn-restart-top",
+          8975
+        ],
+        [
+          "touchstart",
+          "btn-restart-top",
+          8975
+        ],
+        [
+          "touchcancel",
+          "btn-restart-top",
+          8998
+        ]
+      ]
+    }
+  ],
+  "pass": true,
+  "browser": "Chrome/159.0.8154.113",
+  "errors": []
+}
